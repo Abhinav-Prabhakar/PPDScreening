@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img" aria-label="Figure 1: two-track study design over 24 months">
+  <defs>
+    <pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.55" fill="#1A1815" opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="700" fill="#F6F1E6"/>
+  <rect width="1600" height="700" fill="url(#paper)"/>
+  <rect x="28" y="28" width="1544" height="644" fill="none" stroke="#D8CFBD" stroke-width="1"/>
+
+  <g font-family="Inter, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="84" y="88" fill="#A63A24" font-size="11" letter-spacing="2.4" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">FIGURE 1 · STUDY DESIGN</text>
+    <text x="82" y="142" fill="#1A1815" font-size="44" font-weight="400" font-family="Palatino, Palatino Linotype, Georgia, serif" letter-spacing="-0.6">Two tracks, one question.</text>
+    <text x="84" y="174" fill="#6E6557" font-size="16.5" font-style="italic" font-family="Palatino, Palatino Linotype, Georgia, serif">Twelve months of feasibility, twenty-four of validation — sequenced so that a null result is still publishable.</text>
+
+    <text x="1512" y="204" fill="#6E6557" text-anchor="end" font-size="10" letter-spacing="2" font-weight="600">MONTHS</text>
+    <line x1="470" y1="222" x2="1512" y2="222" stroke="#1A1815" stroke-width="1.2"/>
+  </g>
+
+  <g>
+    <line x1="470.0" y1="222" x2="470.0" y2="596" stroke="#D8CFBD" stroke-width="1" stroke-dasharray="2 5"/><line x1="470.0" y1="222" x2="470.0" y2="229" stroke="#1A1815" stroke-width="1"/><text x="470.0" y="249" fill="#6E6557" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">0</text><line x1="730.5" y1="222" x2="730.5" y2="596" stroke="#D8CFBD" stroke-width="1" stroke-dasharray="2 5"/><line x1="730.5" y1="222" x2="730.5" y2="229" stroke="#1A1815" stroke-width="1"/><text x="730.5" y="249" fill="#6E6557" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">6</text><line x1="991.0" y1="222" x2="991.0" y2="596" stroke="#D8CFBD" stroke-width="1" stroke-dasharray="2 5"/><line x1="991.0" y1="222" x2="991.0" y2="229" stroke="#1A1815" stroke-width="1"/><text x="991.0" y="249" fill="#6E6557" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">12</text><line x1="1251.5" y1="222" x2="1251.5" y2="596" stroke="#D8CFBD" stroke-width="1" stroke-dasharray="2 5"/><line x1="1251.5" y1="222" x2="1251.5" y2="229" stroke="#1A1815" stroke-width="1"/><text x="1251.5" y="249" fill="#6E6557" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">18</text><line x1="1512.0" y1="222" x2="1512.0" y2="596" stroke="#D8CFBD" stroke-width="1" stroke-dasharray="2 5"/><line x1="1512.0" y1="222" x2="1512.0" y2="229" stroke="#1A1815" stroke-width="1"/><text x="1512.0" y="249" fill="#6E6557" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">24</text>
+    <rect x="470.0" y="276" width="260.5" height="32" fill="none" stroke="#1A1815" stroke-width="1.2"/><rect x="643.7" y="346" width="347.3" height="32" fill="#1A1815"/><rect x="730.5" y="416" width="173.7" height="32" fill="none" stroke="#1A1815" stroke-width="1.2"/><rect x="991.0" y="486" width="521.0" height="32" fill="#A63A24"/><rect x="1338.3" y="556" width="173.7" height="32" fill="none" stroke="#1A1815" stroke-width="1.2"/>
+  </g>
+
+  <g>
+    <text x="84" y="296" fill="#6E6557" font-family="Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.2" font-weight="600">PROTOCOL &amp; ETHICS</text><text x="657.7" y="366.5" fill="#F6F1E6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="0.3">n = 120–150  ·  EPDS primary</text><text x="84" y="366" fill="#6E6557" font-family="Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.2" font-weight="600">TRACK A · FEASIBILITY</text><text x="84" y="436" fill="#6E6557" font-family="Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.2" font-weight="600">PAPER 1 · LEAKAGE AUDIT</text><text x="1005.0" y="506.5" fill="#F6F1E6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="0.3">n = 550–750  ·  blinded interview</text><text x="84" y="506" fill="#6E6557" font-family="Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.2" font-weight="600">TRACK B · VALIDATION</text><text x="84" y="576" fill="#6E6557" font-family="Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.2" font-weight="600">PAPERS 3–5</text>
+  </g>
+
+  <line x1="84" y1="614" x2="1516" y2="614" stroke="#D8CFBD" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="84" y="642" fill="#6E6557" font-size="11" letter-spacing="0.4">GATES — protocol signed M2 · IEC approval M5–6 · pilot QC M7 · Track B funded M12 · ≥100 interview-confirmed cases M22</text>
+    <text x="1516" y="642" fill="#6E6557" text-anchor="end" font-size="11" letter-spacing="1.6">PPD SCREENING · 2026</text>
+  </g>
+</svg>

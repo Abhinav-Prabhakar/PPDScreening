@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this protocol, these instruments or this evaluation design, please cite the repository."
+title: "PPD Screening: a voice test for the fourth trimester"
+abstract: "A research dossier for leakage-controlled, multilingual, audio-first postpartum depression screening at the Indian postnatal contact, evaluated against blinded clinical interview."
+type: software
+authors:
+  - name: "Nisha"
+  - name: "Navami"
+  - name: "Abhinav Prabhakar"
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/Abhinav-Prabhakar/PPDScreening"
+keywords:
+  - postpartum depression
+  - multimodal machine learning
+  - speech biomarkers
+  - India
+  - clinical validation
+  - EPDS

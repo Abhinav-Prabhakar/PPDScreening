@@ -1,0 +1,47 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Participant data — never commit
+data/
+raw/
+recordings/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.avi
+*.csv
+*.xlsx
+*.parquet
+*.dta
+*.sav
+
+# Credentials and local config
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Local notes
+scratch/
+*.local.md
