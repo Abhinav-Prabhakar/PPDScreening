@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The first 90 days — PPD Screening</title>
+<meta name="description" content="Thirteen weeks of tasks, owners and done-criteria for the first quarter of the PPD Screening project.">
+<meta name="theme-color" content="#F4EFE4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="doc.css?v=1">
+</head>
+<body class="doc-page" data-doc="sprint">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="masthead" id="masthead">
+  <a class="brand" href="index.html" aria-label="PPD Screening — home">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>PPD Screening</span>
+  </a>
+  <nav class="doc-crumb" aria-label="Breadcrumb">
+    <a href="index.html#dossier">Dossier</a>
+    <span class="sep" aria-hidden="true">/</span>
+    <span>The first 90 days</span>
+  </nav>
+  <div class="head-actions">
+    <a class="head-link" href="index.html">Home <span aria-hidden="true">↖</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+      <span class="menu-btn-label">Contents</span>
+      <span class="menu-btn-line" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-inner wrap">
+    <div class="menu-head">
+      <p class="menu-kicker">Contents · Fourteen documents</p>
+      <button class="menu-close" id="menuClose" aria-label="Close contents">Close</button>
+    </div>
+    <div class="menu-catalogue" data-catalogue></div>
+    <div class="menu-foot">
+      <a href="index.html">Home</a>
+      <a href="https://github.com/Abhinav-Prabhakar/PPDScreening" target="_blank" rel="noopener">Source ↗</a>
+      <a href="https://github.com/Abhinav-Prabhakar/PPDScreening/blob/main/CITATION.cff" target="_blank" rel="noopener">Cite ↗</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="doc-hero">
+    <div class="wrap">
+      <div class="doc-hero-rule">
+        <span>Document 02 · 13</span>
+        <span>The first 90 days</span>
+        <span>Start week of 15 December 2026</span>
+      </div>
+      <div class="doc-hero-grid">
+        <div class="doc-hero-copy">
+          <p class="doc-kicker">The executable quarter</p>
+          <h1 class="doc-title">Thirteen weeks. <em>One question.</em></h1>
+          <p class="doc-lede">The version of the plan you can actually run. Every task has an owner and a definition of done. If a task slips, the date moves — not the scope.</p>
+          <div class="doc-tags">
+            <span>90 days</span>
+            <span>32 tasks</span>
+            <span>3 owners</span>
+            <span>1 decisive meeting</span>
+          </div>
+        </div>
+        <aside class="doc-plate">
+          <div class="plate-top"><span>Quarter</span><span>02 / 13</span></div>
+          <p class="plate-num">02</p>
+          <svg class="plate-svg" viewBox="0 0 300 132" role="img" aria-label="Thirteen week columns with five gates">
+            <g class="p-rule">
+              <path d="M6 108h288"/>
+              <path d="M22 108V24M44 108V24M66 108V24M88 108V24M110 108V24M132 108V24M154 108V24M176 108V24M198 108V24M220 108V24M242 108V24M264 108V24M286 108V24" stroke-dasharray="1 5"/>
+            </g>
+            <g class="p-fill">
+              <rect x="16" y="86" width="12" height="22"/>
+              <rect x="38" y="86" width="12" height="22"/>
+              <rect x="60" y="70" width="12" height="38"/>
+              <rect x="82" y="70" width="12" height="38"/>
+              <rect x="104" y="54" width="12" height="54"/>
+              <rect x="126" y="54" width="12" height="54"/>
+              <rect x="148" y="38" width="12" height="70"/>
+              <rect x="170" y="38" width="12" height="70"/>
+              <rect x="192" y="26" width="12" height="82"/>
+              <rect x="214" y="26" width="12" height="82"/>
+              <rect x="236" y="16" width="12" height="92"/>
+              <rect x="258" y="16" width="12" height="92"/>
+              <rect x="280" y="10" width="12" height="98"/>
+            </g>
+            <g class="p-accent">
+              <path d="M4 96h292"/>
+              <circle cx="22" cy="96" r="2.5" fill="var(--accent)" stroke="none"/>
+              <circle cx="110" cy="96" r="2.5" fill="var(--accent)" stroke="none"/>
+              <circle cx="176" cy="96" r="2.5" fill="var(--accent)" stroke="none"/>
+              <circle cx="242" cy="96" r="2.5" fill="var(--accent)" stroke="none"/>
+            </g>
+            <text x="6" y="124">W1</text>
+            <text x="126" y="124">W6</text>
+            <text x="266" y="124">W12</text>
+            <text x="6" y="8">DAY 0</text>
+            <text x="292" y="8" text-anchor="end">DAY 90</text>
+          </svg>
+          <dl class="plate-facts">
+            <div><dt>Start</dt><dd>15 Dec 2026</dd></div>
+            <div><dt>End state</dt><dd>Protocol frozen · IEC submitted</dd></div>
+            <div><dt>Critical path</dt><dd>Labels → ethics → dry run</dd></div>
+            <div><dt>Owner</dt><dd>Abhinav · Nisha · Navami</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="doc-shell wrap">
+    <aside class="doc-index">
+      <p class="di-label">On this page</p>
+      <nav data-section-index></nav>
+      <div class="di-source"><p>Source record</p><span>Repository markdown · not the reading interface</span></div>
+    </aside>
+
+    <article class="doc-body">
+
+      <section class="chapter" id="endstate" data-title="End state" data-short="End state">
+        <header class="chapter-head">
+          <span class="chapter-num">01</span>
+          <div>
+            <h2>Six things exist <em>on day 90.</em></h2>
+            <p class="chapter-sub">Not a demo. Not a model. The artefacts that make the next quarter possible.</p>
+          </div>
+        </header>
+
+        <div class="card-grid">
+          <div class="vcard"><span class="vcard-kicker">Clinical</span><h3>Protocol frozen</h3><p>Version 1.0, signed off by two clinicians, with the labelling manual attached.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Ethics</span><h3>IEC submitted</h3><p>Complete package, acknowledgement number, queries tracked.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Labels</span><h3>Manual signed</h3><p>κ computed on vignettes, target ≥0.70, severity rules fixed.</p></div>
+          <div class="vcard"><span class="vcard-kicker">ML</span><h3>Pipelines running</h3><p>Clinical, audio and text baselines reproducible on public data.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Field</span><h3>One site ready</h3><p>Room, power, privacy, RAs trained, dry run ≥90% complete.</p></div>
+          <div class="vcard vcard-accent"><span class="vcard-kicker">Writing</span><h3>First paper drafted</h3><p>The EPDS leakage audit abstract submitted to ML4H.</p></div>
+        </div>
+
+        <div class="callout">
+          <span class="callout-kicker">The honest end state</span>
+          No participant has been recruited. That is correct. The quarter buys permission, labels and a reproducible pipeline — not data.
+        </div>
+      </section>
+
+      <section class="chapter" id="weeks" data-title="The weeks" data-short="Weeks">
+        <header class="chapter-head">
+          <span class="chapter-num">02</span>
+          <div>
+            <h2>Week by week, <em>task by task.</em></h2>
+            <p class="chapter-sub">Open a block to see the work, the owner, and the test for “done”.</p>
+          </div>
+        </header>
+
+        <div class="acc">
+          <details open>
+            <summary><em>W1–2</em><span>Ratify and unblock</span></summary>
+            <div class="acc-body wide">
+              <div class="ledger-wrap">
+                <table class="ledger ledger-compact">
+                  <thead><tr><th>#</th><th>Task</th><th>Owner</th><th>Done when</th></tr></thead>
+                  <tbody>
+                    <tr><td class="mono">1.1</td><td>Team meeting: ratify D1–D8</td><td class="mono">All</td><td>Minutes circulated; changes written into the master plan</td></tr>
+                    <tr><td class="mono">1.2</td><td>Appoint faculty PI; confirm NIMHANS supervision</td><td class="mono">Nisha</td><td>Named PI with institutional signature authority</td></tr>
+                    <tr><td class="mono">1.3</td><td>Confirm two recruitment sites in principle</td><td class="mono">Navami</td><td>Verbal yes from BBMP UPHC + private maternity OPD</td></tr>
+                    <tr><td class="mono">1.4</td><td>Create encrypted storage and repo structure</td><td class="mono">Abhinav</td><td>Access log exists; no data yet</td></tr>
+                    <tr><td class="mono">1.5</td><td>Download DAIC-WOZ + E-DAIC; request Androids, MODMA</td><td class="mono">Abhinav</td><td>Files on disk; access emails archived</td></tr>
+                    <tr><td class="mono">1.6</td><td>Pull MAASTHI Kannada EPDS from OSF</td><td class="mono">Abhinav</td><td>CSV + codebook read; missingness summarised</td></tr>
+                    <tr><td class="mono">1.7</td><td>Draft one-page site concept note (English + Kannada)</td><td class="mono">Nisha</td><td>Two pages max; reviewed by Navami</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p><strong>Failure mode to avoid:</strong> starting model work before 1.1 and 1.2 are done. The decisions change what gets built.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><em>W3–4</em><span>Protocol and instruments</span></summary>
+            <div class="acc-body wide">
+              <div class="ledger-wrap">
+                <table class="ledger ledger-compact">
+                  <thead><tr><th>#</th><th>Task</th><th>Owner</th><th>Done when</th></tr></thead>
+                  <tbody>
+                    <tr><td class="mono">2.1</td><td>Circulate protocol v0.9 to psychiatrist + obstetrician</td><td class="mono">Nisha</td><td>Comments returned in writing</td></tr>
+                    <tr><td class="mono">2.2</td><td>Draft labelling manual v0.1</td><td class="mono">Nisha</td><td>Covers bipolar, psychosis, grief, thyroid, anaemia, infant loss</td></tr>
+                    <tr><td class="mono">2.3</td><td>Schedule labelling workshop; write 8–10 vignettes</td><td class="mono">Nisha</td><td>Vignettes span mild / moderate / severe / uncertain / exclude</td></tr>
+                    <tr><td class="mono">2.4</td><td>Commission Kannada + Hindi translation of scales and consent</td><td class="mono">Navami</td><td>Back-translation discrepancies resolved</td></tr>
+                    <tr><td class="mono">2.5</td><td>Build QC gate + audio feature extractor on DAIC-WOZ</td><td class="mono">Abhinav</td><td>120 features extracted; QC report per file</td></tr>
+                    <tr><td class="mono">2.6</td><td>Draft EPDS leakage audit protocol</td><td class="mono">Abhinav</td><td>One page: datasets, leaky-feature taxonomy, re-analysis plan</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p><strong>Watch:</strong> the EPDS already has Kannada and Hindi translations. Use them; back-translation is for consent documents and new items.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><em>W5–6</em><span>Labels and ethics package</span></summary>
+            <div class="acc-body wide">
+              <div class="ledger-wrap">
+                <table class="ledger ledger-compact">
+                  <thead><tr><th>#</th><th>Task</th><th>Owner</th><th>Done when</th></tr></thead>
+                  <tbody>
+                    <tr><td class="mono">3.1</td><td>Run labelling workshop (half day)</td><td class="mono">Nisha</td><td>κ computed; target ≥0.70 or manual revised</td></tr>
+                    <tr><td class="mono">3.2</td><td>Labelling manual v1.0 signed off</td><td class="mono">Nisha</td><td>Two clinicians sign; version frozen</td></tr>
+                    <tr><td class="mono">3.3</td><td>Assemble ethics package</td><td class="mono">Nisha + PI</td><td>PIS, ICF, DMP, safety SOP, DSA, CVs complete</td></tr>
+                    <tr><td class="mono">3.4</td><td>Site visits: BBMP UPHC, private OPD, St John’s</td><td class="mono">Navami</td><td>Room, power, privacy, flow assessed with instrument 03</td></tr>
+                    <tr><td class="mono">3.5</td><td>Clinical-only baseline on MAASTHI</td><td class="mono">Abhinav</td><td>Elastic net + calibration; AUC with CI documented</td></tr>
+                    <tr><td class="mono">3.6</td><td>Audio baseline with permutation + domain controls</td><td class="mono">Abhinav</td><td>Permutation ≈0.5; domain classifier reported</td></tr>
+                    <tr><td class="mono">3.7</td><td>Complete clinician needs assessment with 10–15 clinicians</td><td class="mono">Nisha</td><td>Responses entered; themes summarised</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p><strong>The workshop is the meeting.</strong> If κ is low, the project has a label problem, not a model problem.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><em>W7–8</em><span>Submission preparation</span></summary>
+            <div class="acc-body wide">
+              <div class="ledger-wrap">
+                <table class="ledger ledger-compact">
+                  <thead><tr><th>#</th><th>Task</th><th>Owner</th><th>Done when</th></tr></thead>
+                  <tbody>
+                    <tr><td class="mono">4.1</td><td>IEC submission via Single Ethics Review</td><td class="mono">PI + Nisha</td><td>Acknowledgement receipt with reference number</td></tr>
+                    <tr><td class="mono">4.2</td><td>Consent forms back-translated; cognitive test with 3 volunteers</td><td class="mono">Navami</td><td>Teach-back succeeds for questions 1, 2, 6</td></tr>
+                    <tr><td class="mono">4.3</td><td>Hire or shortlist two female Kannada-speaking RAs</td><td class="mono">Navami</td><td>Interview panel done; offers pending IEC</td></tr>
+                    <tr><td class="mono">4.4</td><td>Text pipeline rung 0: TF-IDF + logistic regression</td><td class="mono">Abhinav</td><td>AUROC with CI; prompt-only baseline alongside</td></tr>
+                    <tr><td class="mono">4.5</td><td>Pre-registration draft + CTRI observational registration</td><td class="mono">Abhinav + PI</td><td>Estimand, exclusions and analysis written before data</td></tr>
+                    <tr><td class="mono">4.6</td><td>Draft TRIPOD+AI checklist</td><td class="mono">Abhinav</td><td>All 27 items mapped or marked pending</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p><strong>Reality check:</strong> 4–6 months to first participant is the planning assumption. Public-data work absorbs the wait.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><em>W9–12</em><span>Dry run and first paper</span></summary>
+            <div class="acc-body wide">
+              <div class="ledger-wrap">
+                <table class="ledger ledger-compact">
+                  <thead><tr><th>#</th><th>Task</th><th>Owner</th><th>Done when</th></tr></thead>
+                  <tbody>
+                    <tr><td class="mono">5.1</td><td>Respond to IEC queries; resubmit if needed</td><td class="mono">PI + Nisha</td><td>No open queries</td></tr>
+                    <tr><td class="mono">5.2</td><td>Dry run at Site A with staff role-play (5 sessions)</td><td class="mono">Navami + RAs</td><td>≥90% of CRF fields complete; timing recorded</td></tr>
+                    <tr><td class="mono">5.3</td><td>Finalise devices, mics, storage, backup</td><td class="mono">Abhinav</td><td>Two identical kits; restore tested</td></tr>
+                    <tr><td class="mono">5.4</td><td>Submit EPDS leakage audit abstract</td><td class="mono">Abhinav</td><td>Submitted with confirmation</td></tr>
+                    <tr><td class="mono">5.5</td><td>Build the fusion skeleton on public data</td><td class="mono">Abhinav</td><td>Runs end-to-end; unit tests pass</td></tr>
+                    <tr><td class="mono">5.6</td><td>Team retrospective</td><td class="mono">All</td><td>Updated risk register; next-quarter plan</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="chapter" id="workshop" data-title="The workshop" data-short="Workshop">
+        <header class="chapter-head">
+          <span class="chapter-num">03</span>
+          <div>
+            <h2>The one meeting <em>that decides the science.</em></h2>
+            <p class="chapter-sub">A half-day clinical panel fixes the reference standard before any data exists. If it does not happen, the project has no target variable.</p>
+          </div>
+        </header>
+
+        <div class="quote-block">
+          <p>If this workshop does not happen, every downstream result will be unfalsifiable.</p>
+          <cite>Labelling protocol · docs/surveys/04</cite>
+        </div>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Decision</th><th>What must be written down</th></tr></thead>
+            <tbody>
+              <tr><td class="mono accent">D1</td><td><strong>Case definition</strong> — DSM-5-TR MDE with peripartum onset, not “perinatal distress”.</td></tr>
+              <tr><td class="mono accent">D2</td><td><strong>Severity bands</strong> — mild / moderate / severe, assigned by clinical judgement per the manual.</td></tr>
+              <tr><td class="mono accent">D3</td><td><strong>Time window</strong> — 6–12 weeks primary; 0–12 months secondary.</td></tr>
+              <tr><td class="mono accent">D4</td><td><strong>Exclusions</strong> — bipolar, psychosis, substance-induced; retained in a safety analysis.</td></tr>
+              <tr><td class="mono accent">D5</td><td><strong>Disagreement</strong> — third-clinician adjudication, recorded.</td></tr>
+              <tr><td class="mono accent">D6</td><td><strong>Reliability</strong> — κ ≥0.70 before main data collection; 10% double-rated.</td></tr>
+              <tr><td class="mono accent">D7</td><td><strong>Escalation</strong> — triggers independent of the model, with a named clinician.</td></tr>
+              <tr><td class="mono accent">D8</td><td><strong>Allowed output</strong> — risk band, contributions, abstention; never a diagnosis.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">Output</span>
+          A signed labelling manual, a calibrated rater panel, and a CRF. The workshop is not a discussion; it is a signing ceremony.
+        </div>
+      </section>
+
+      <section class="chapter" id="gate" data-title="Day-90 gate" data-short="Gate">
+        <header class="chapter-head">
+          <span class="chapter-num">04</span>
+          <div>
+            <h2>The day-90 gate.</h2>
+          </div>
+        </header>
+
+        <div class="split">
+          <div class="split-keep">
+            <p class="split-label">Pass</p>
+            <h3>All six are true</h3>
+            <ul>
+              <li>IEC submitted, with a reference number.</li>
+              <li>Protocol v1.0 frozen.</li>
+              <li>Labelling manual signed by two clinicians.</li>
+              <li>Public-data pipelines reproduce a baseline.</li>
+              <li>Pilot site agrees and RAs are trained.</li>
+              <li>Paper 1 abstract submitted.</li>
+            </ul>
+          </div>
+          <div class="split-cut">
+            <p class="split-label">Fail</p>
+            <h3>Any one is missing</h3>
+            <ul>
+              <li>No PI by week 4 — escalate to the department head.</li>
+              <li>κ &lt;0.70 — rewrite the manual and re-run the workshop.</li>
+              <li>Site says no — activate St John’s; do not lower the bar to a psychiatry OPD.</li>
+              <li>IEC wants full board — absorb with public-data work; do not recruit.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="risks" data-title="Quarter risks" data-short="Risks">
+        <header class="chapter-head">
+          <span class="chapter-num">05</span>
+          <div>
+            <h2>What could break <em>this quarter.</em></h2>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Risk</th><th>Trigger</th><th>Response</th></tr></thead>
+            <tbody>
+              <tr><td><strong>No faculty PI</strong></td><td>Not appointed by week 4</td><td>Escalate to department head. The project cannot submit without one.</td></tr>
+              <tr><td><strong>Labelling κ &lt;0.70</strong></td><td>Workshop result</td><td>Rewrite manual, re-run workshop. Do not proceed to data collection.</td></tr>
+              <tr><td><strong>Site withdraws</strong></td><td>Week 6 review</td><td>Activate St John’s. Do not substitute a psychiatry OPD.</td></tr>
+              <tr><td><strong>Full-board IEC review</strong></td><td>Week 9 letter</td><td>Absorb with public-data work. Do not start recruitment.</td></tr>
+              <tr><td><strong>DAIC-WOZ delayed</strong></td><td>Week 2</td><td>Use E-DAIC or Androids; MAASTHI proceeds independently.</td></tr>
+              <tr><td><strong>Team bandwidth</strong></td><td>Any slipped task</td><td>Cut video, cut paper 2, protect the labelling and IEC path.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="cut" data-title="Do not" data-short="Do not">
+        <header class="chapter-head">
+          <span class="chapter-num">06</span>
+          <div>
+            <h2>Do not, <em>in the first 90 days.</em></h2>
+          </div>
+        </header>
+
+        <div class="split">
+          <div class="split-cut">
+            <p class="split-label">Forbidden</p>
+            <h3>Six ways to waste the quarter</h3>
+            <ul>
+              <li>Train a fusion model on synthetic data and report a number.</li>
+              <li>Promise a site a deployment date.</li>
+              <li>Recruit one participant before IEC approval.</li>
+              <li>Collect video “just in case”.</li>
+              <li>Submit an abstract claiming results you do not have.</li>
+              <li>Let EPDS be both feature and label in the same experiment.</li>
+            </ul>
+          </div>
+          <div class="split-keep">
+            <p class="split-label">Rhythm</p>
+            <h3>How the quarter stays honest</h3>
+            <ul>
+              <li><strong>Monday, 30 min:</strong> clinical, field and ML stand-up.</li>
+              <li><strong>Friday, 15 min:</strong> written update — moved, stuck, changed.</li>
+              <li><strong>Monthly:</strong> risk register and IEC progress note.</li>
+              <li><strong>End of quarter:</strong> retrospective and re-plan.</li>
+              <li>Keep updates in one file; they become the methods section.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">Day 90</span>
+          Protocol frozen. IEC submitted. Labelling manual signed. Public-data pipelines running. One pilot site ready. First paper drafted.
+        </div>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="doc-footer">
+  <div class="wrap">
+    <div class="doc-pager" data-pager></div>
+    <div class="dfoot-bottom">
+      <p>PPD Screening · Research dossier · Vol. 1</p>
+      <p>Research prototype. Not a medical device. No data collected.</p>
+      <a href="contents.html">All documents →</a>
+    </div>
+  </div>
+</footer>
+
+<script src="doc.js?v=1"></script>
+</body>
+</html>

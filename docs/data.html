@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data dictionary — PPD Screening</title>
+<meta name="description" content="Identifiers, clinical variables, EPDS fields, derived labels, quality rules and restricted fields for the PPD Screening study.">
+<meta name="theme-color" content="#F4EFE4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="doc.css?v=1">
+</head>
+<body class="doc-page" data-doc="data">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="masthead" id="masthead">
+  <a class="brand" href="index.html" aria-label="PPD Screening — home"><span class="brand-mark" aria-hidden="true"></span><span>PPD Screening</span></a>
+  <nav class="doc-crumb" aria-label="Breadcrumb"><a href="index.html#dossier">Dossier</a><span class="sep" aria-hidden="true">/</span><span>Data dictionary</span></nav>
+  <div class="head-actions">
+    <a class="head-link" href="index.html">Home <span aria-hidden="true">↖</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label">Contents</span><span class="menu-btn-line" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-inner wrap">
+    <div class="menu-head"><p class="menu-kicker">Contents · Fourteen documents</p><button class="menu-close" id="menuClose" aria-label="Close contents">Close</button></div>
+    <div class="menu-catalogue" data-catalogue></div>
+    <div class="menu-foot"><a href="index.html">Home</a><a href="https://github.com/Abhinav-Prabhakar/PPDScreening" target="_blank" rel="noopener">Source ↗</a><a href="https://github.com/Abhinav-Prabhakar/PPDScreening/blob/main/CITATION.cff" target="_blank" rel="noopener">Cite ↗</a></div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="doc-hero">
+    <div class="wrap">
+      <div class="doc-hero-rule"><span>Document 07 · 13</span><span>Data dictionary · v0.1</span><span>Clinical and tabular variables</span></div>
+      <div class="doc-hero-grid">
+        <div class="doc-hero-copy">
+          <p class="doc-kicker">Every variable, every rule, three locked fields</p>
+          <h1 class="doc-title">A small table, <em>defended field by field.</em></h1>
+          <p class="doc-lede">Collect from the obstetric record wherever possible. Pre-specify twelve variables for the model. Lock the fields whose leak could endanger a woman behind a second access list.</p>
+          <div class="doc-tags"><span>42-variable superset</span><span>~12 model variables</span><span>3 restricted</span><span>Declined ≠ blank</span></div>
+        </div>
+        <aside class="doc-plate">
+          <div class="plate-top"><span>Dataset</span><span>07 / 13</span></div>
+          <p class="plate-num">07</p>
+          <svg class="plate-svg" viewBox="0 0 300 132" role="img" aria-label="A wide source table narrowed to twelve model variables and three restricted fields">
+            <g class="p-rule"><rect x="6" y="14" width="128" height="88"/></g>
+            <g class="p-ink">
+              <path d="M6 26h128M6 38h128M6 50h128M6 62h128M6 74h128M6 86h128"/>
+              <path d="M38 14v88M70 14v88M102 14v88"/>
+            </g>
+            <text x="6" y="112">42 collected</text>
+            <g class="p-accent"><path d="M136 58h30"/><path d="M162 54l8 4-8 4"/></g>
+            <g class="p-paper"><rect x="174" y="26" width="50" height="64"/></g>
+            <g class="p-ink"><path d="M182 40h34M182 50h28M182 60h32M182 70h22M182 80h30"/></g>
+            <text x="174" y="112">12 model</text>
+            <g class="p-accent"><path d="M226 58h18"/><path d="M240 54l8 4-8 4"/></g>
+            <g class="p-accent"><rect x="252" y="34" width="42" height="48"/><path d="M264 46v12M264 64v4"/></g>
+            <text x="252" y="112">3 locked</text>
+            <text x="252" y="124">separate table</text>
+          </svg>
+          <dl class="plate-facts">
+            <div><dt>Identifiers</dt><dd>Study ID only; no names</dd></div>
+            <div><dt>Primary label</dt><dd>Blinded interview</dd></div>
+            <div><dt>EPDS</dt><dd>Predictor, never both</dd></div>
+            <div><dt>Blank</dt><dd>Always a data-entry error</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="doc-shell wrap">
+    <aside class="doc-index">
+      <p class="di-label">On this page</p>
+      <nav data-section-index></nav>
+      <div class="di-source"><p>Source record</p><span>Repository markdown · not the reading interface</span></div>
+    </aside>
+
+    <article class="doc-body">
+
+      <section class="chapter" id="principles" data-title="Principles" data-short="Principles">
+        <header class="chapter-head">
+          <span class="chapter-num">01</span>
+          <div>
+            <h2>Five rules <em>before the first field.</em></h2>
+          </div>
+        </header>
+
+        <div class="card-grid">
+          <div class="vcard"><span class="vcard-kicker">01 · Burden</span><h3>Steal from the record</h3><p>Obstetric and demographic fields come from the existing register. Near-zero burden on the mother.</p></div>
+          <div class="vcard"><span class="vcard-kicker">02 · Discipline</span><h3>Twelve variables, pre-specified</h3><p>Collect the rest for secondary analyses only. The model gets a fixed, defensible set.</p></div>
+          <div class="vcard"><span class="vcard-kicker">03 · Danger</span><h3>Three fields are restricted</h3><p>IPV, prior psychiatric history and income live in a separate table with stricter access.</p></div>
+          <div class="vcard"><span class="vcard-kicker">04 · Circularity</span><h3>Never both feature and label</h3><p>EPDS items cannot be a predictor and the target at the same timepoint. The interview is the label.</p></div>
+          <div class="vcard vcard-accent"><span class="vcard-kicker">05 · Honesty</span><h3>Declined is a value</h3><p>Every field has an explicit “declined” option. Blank is a data-entry error, not a category.</p></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="identifiers" data-title="Identifiers" data-short="Identifiers">
+        <header class="chapter-head">
+          <span class="chapter-num">02</span>
+          <div>
+            <h2>An ID, <em>never a name.</em></h2>
+            <p class="chapter-sub">The study ID encodes site and sequence. It never contains a name, phone number or address.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Field</th><th>Type</th><th>Coding</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">study_id</td><td>string</td><td class="mono">PPD-&lt;site&gt;-&lt;seq&gt;</td><td>Never contains name or phone.</td></tr>
+              <tr><td class="mono">site_code</td><td>categorical</td><td class="mono">S01, S02 …</td><td>Used for site-stratified validation.</td></tr>
+              <tr><td class="mono">visit</td><td>categorical</td><td class="mono">v1_index · v2_ref · v3_3mo · v4_6mo</td><td>All visits from one mother stay in one fold.</td></tr>
+              <tr><td class="mono">date_index</td><td>date</td><td class="mono">ISO 8601</td><td>Used for temporal splits.</td></tr>
+              <tr><td class="mono">consent_audio</td><td>bool</td><td class="mono">0 / 1</td><td>Separate tick.</td></tr>
+              <tr><td class="mono">consent_video</td><td>bool</td><td class="mono">0 / 1</td><td>Separate tick; optional sub-study.</td></tr>
+              <tr><td class="mono">consent_training</td><td>bool</td><td class="mono">0 / 1</td><td>Secondary use of recordings.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <span class="callout-kicker">The linkage rule</span>
+          Names, phone numbers and addresses live only in the linkage file held by the PI. The analysis dataset contains <strong>no free-text identifiers</strong>.
+        </div>
+      </section>
+
+      <section class="chapter" id="demographics" data-title="Demographics" data-short="Demographics">
+        <header class="chapter-head">
+          <span class="chapter-num">03</span>
+          <div>
+            <h2>Context, <em>not a scorecard.</em></h2>
+            <p class="chapter-sub">Socio-economic variables are confounders and service-access proxies. Income is restricted and non-response-prone; the asset index is often better in India.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Field</th><th>Coding</th><th>Why it is here</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">age_years</td><td class="mono">16–50</td><td>Non-linear risk; confounder.</td></tr>
+              <tr><td class="mono">education_level</td><td class="mono">0 none → 5 postgrad</td><td>SES; weak predictor, strong fairness axis.</td></tr>
+              <tr><td class="mono accent">income_band</td><td class="mono">1 &lt;₹10k → 5 &gt;₹1L · 9 declined</td><td><strong>Restricted.</strong> Strong but non-response-prone.</td></tr>
+              <tr><td class="mono">asset_index</td><td class="mono">0–10 household assets</td><td>Better than income in India.</td></tr>
+              <tr><td class="mono">employment</td><td class="mono">homemaker · daily wage · salaried · self-employed · other</td><td>Financial stress proxy.</td></tr>
+              <tr><td class="mono">family_type</td><td class="mono">nuclear · joint · extended · other</td><td>Support structure; India-specific.</td></tr>
+              <tr><td class="mono">residence</td><td class="mono">urban · rural/peri-urban</td><td>Service access and norms.</td></tr>
+              <tr><td class="mono">travel_time_min</td><td class="mono">minutes</td><td>Access; predicts loss to follow-up.</td></tr>
+              <tr><td class="mono">phone_owned</td><td class="mono">0 / 1</td><td>Follow-up feasibility.</td></tr>
+              <tr><td class="mono">marital_status</td><td class="mono">married · single · separated · widowed</td><td>Single/widowed risk.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="obstetric" data-title="Obstetric" data-short="Obstetric">
+        <header class="chapter-head">
+          <span class="chapter-num">04</span>
+          <div>
+            <h2>The variables that <em>carry signal.</em></h2>
+            <p class="chapter-sub">Effect sizes from the source memo. Several are weak but expected by clinicians; the model pre-specifies the strong ones and collects the rest for secondary work.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Field</th><th>Evidence</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Prior depression</strong></td><td class="num">OR 3.09</td><td>Strongest single predictor. Restricted.</td></tr>
+              <tr><td><strong>Substance use</strong></td><td class="num">OR 3.67</td><td>Under-reported; restricted.</td></tr>
+              <tr><td><strong>Social support</strong></td><td class="num">OR 3.57</td><td>MSPSS or three-item; high burden.</td></tr>
+              <tr><td><strong>Relationship satisfaction</strong></td><td class="num">RR 3.47</td><td>Ordinal 1–5.</td></tr>
+              <tr><td><strong>Sleep quality</strong></td><td class="num">OR 2.71</td><td>0–3 or PSQI.</td></tr>
+              <tr><td><strong>IPV · last 12 months</strong></td><td class="num">OR 2.5–4.1</td><td>Highest ethical risk. Separate table, private interview.</td></tr>
+              <tr><td><strong>Preterm</strong></td><td class="num">OR 1.79</td><td>&lt;37 weeks; collinear with NICU.</td></tr>
+              <tr><td><strong>Unplanned pregnancy</strong></td><td class="num">OR 1.55</td><td>No / ambivalent / yes / declined.</td></tr>
+              <tr><td><strong>Anaemia</strong></td><td class="num">OR 1.53</td><td>Hb &lt;11 g/dL; common in India.</td></tr>
+              <tr><td><strong>BMI</strong></td><td class="num">OR 1.30</td><td>Continuous; missingness moderate.</td></tr>
+              <tr><td><strong>Delivery mode</strong></td><td class="num">OR 1.12</td><td>Weak but expected; elective vs emergency CS.</td></tr>
+              <tr><td><strong>Obstetric complication</strong></td><td class="num">OR 1.28–1.59</td><td>GDM, PIH, PPH, other.</td></tr>
+              <tr><td><strong>Thyroid (TSH)</strong></td><td class="num">RR 1.49</td><td>Thyroid autoimmunity; lab value.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">Ethically loaded, not modifiable</span>
+          Infant sex is recorded because family reaction matters in the Indian context. It is <strong>never presented as a modifiable risk factor</strong> and never used in a clinician-facing explanation as a lever.
+        </div>
+      </section>
+
+      <section class="chapter" id="restricted" data-title="Restricted fields" data-short="Restricted">
+        <header class="chapter-head">
+          <span class="chapter-num">05</span>
+          <div>
+            <h2>Three fields behind <em>a second lock.</em></h2>
+            <p class="chapter-sub">A leak of these fields can endanger a woman. They live in a separate encrypted table, with a different access list, and never appear in the analysis dataset as free text.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Field</th><th>Why it is dangerous</th><th>Access rule</th></tr></thead>
+            <tbody>
+              <tr><td><strong>IPV in the last 12 months</strong></td><td>Disclosure can trigger retaliation. Family involvement is forbidden.</td><td>Separate table · PI + named clinician only.</td></tr>
+              <tr><td><strong>Prior psychiatric history</strong></td><td>Stigma; employment and family consequences.</td><td>Restricted subset · role-based access · audit log.</td></tr>
+              <tr><td><strong>Income band</strong></td><td>High non-response; identifying in small sites.</td><td>Restricted; aggregated before analysis where possible.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="body-text">Related fields — prior anxiety, prior treatment, family history of mental illness — sit in the same restricted subset. The analysis dataset uses a flagged indicator only where ethically permissible, and the indicator itself is reviewed by the clinical lead.</p>
+
+        <div class="quote-block">
+          <p>Collect the minimum that changes a decision. Lock the rest.</p>
+          <cite>Data dictionary · principle 3</cite>
+        </div>
+      </section>
+
+      <section class="chapter" id="instruments" data-title="Index instruments" data-short="Instruments">
+        <header class="chapter-head">
+          <span class="chapter-num">06</span>
+          <div>
+            <h2>Ten items, <em>three factors, one flag.</em></h2>
+            <p class="chapter-sub">EPDS is the primary predictor, never the primary label. Items are stored for sensitivity analyses, not entered as ten dummies.</p>
+          </div>
+        </header>
+
+        <div class="matrix" style="--cols:5" data-reveal>
+          <div class="mx-cell"><b>1</b>Anhedonia · 0–3</div>
+          <div class="mx-cell"><b>2</b>Anhedonia · 0–3</div>
+          <div class="mx-cell"><b>3</b>Anxiety · 0–3</div>
+          <div class="mx-cell"><b>4</b>Anxiety · 0–3</div>
+          <div class="mx-cell"><b>5</b>Anxiety · 0–3</div>
+          <div class="mx-cell"><b>6</b>Anxiety · 0–3</div>
+          <div class="mx-cell"><b>7</b>Depression · 0–3</div>
+          <div class="mx-cell"><b>8</b>Depression · 0–3</div>
+          <div class="mx-cell"><b>9</b>Depression · 0–3</div>
+          <div class="mx-cell acc"><b>10</b>Safety flag · any &gt;0</div>
+        </div>
+
+        <div class="stat-strip">
+          <div class="stat-cell"><span class="sn">0–30</span><span class="sl">EPDS total</span><span class="ss">primary predictor</span></div>
+          <div class="stat-cell"><span class="sn">0–27</span><span class="sl">PHQ-9</span><span class="ss">secondary; different women flagged</span></div>
+          <div class="stat-cell"><span class="sn">0–21</span><span class="sl">GAD-7</span><span class="ss">anxiety; distinct construct</span></div>
+          <div class="stat-cell"><span class="sn">≥13</span><span class="sl">comparability label</span><span class="ss">secondary only, never the primary truth</span></div>
+        </div>
+
+        <div class="ledger-wrap">
+          <table class="ledger ledger-compact">
+            <thead><tr><th>Derived factor</th><th>Items</th><th>Use</th></tr></thead>
+            <tbody>
+              <tr><td>epds_anhedonia</td><td class="mono">1–2</td><td>Factor score; symptom dimension.</td></tr>
+              <tr><td>epds_anxiety</td><td class="mono">3–6</td><td>Factor score; often the presenting complaint.</td></tr>
+              <tr><td>epds_depression</td><td class="mono">7–10</td><td>Factor score; item 10 is also the safety flag.</td></tr>
+              <tr><td>functional_impairment</td><td class="mono">0–3</td><td>Study-specific, not validated; used for severity context.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="reference" data-title="Reference standard" data-short="Reference">
+        <header class="chapter-head">
+          <span class="chapter-num">07</span>
+          <div>
+            <h2>The blinded CRF <em>is the truth.</em></h2>
+            <p class="chapter-sub">A separate form, a separate assessor, within 14 days. The assessor never sees the EPDS, the audio or the model.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Field</th><th>Coding</th><th>Rule</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">ref_interview</td><td class="mono">MINI-Plus · SCID-5-RV</td><td>Record the version.</td></tr>
+              <tr><td class="mono">ref_date</td><td class="mono">ISO 8601</td><td>≤14 days after index.</td></tr>
+              <tr><td class="mono">mdd_current</td><td class="mono">0 / 1</td><td>DSM-5-TR MDE, peripartum onset.</td></tr>
+              <tr><td class="mono">mdd_onset_window</td><td class="mono">antenatal · 0–4 wk · 5–12 wk · 13–26 wk · 27–52 wk</td><td>Pre-specified; primary window 6–12 weeks.</td></tr>
+              <tr><td class="mono">severity</td><td class="mono">none · mild · moderate · severe</td><td>Clinical judgement per manual.</td></tr>
+              <tr><td class="mono">bipolar_screen</td><td class="mono">0 / 1</td><td>Lifetime mania/hypomania module.</td></tr>
+              <tr><td class="mono">psychosis_screen</td><td class="mono">0 / 1</td><td>Exclude from primary analysis; retain in safety analysis.</td></tr>
+              <tr><td class="mono">suicidal_ideation</td><td class="mono">none · passive · active · plan/intent</td><td>Independent of EPDS.</td></tr>
+              <tr><td class="mono">self_harm_history</td><td class="mono">0 / 1</td><td>Risk channel.</td></tr>
+              <tr><td class="mono">irr_double_rated</td><td class="mono">0 / 1</td><td>10% sample; κ reported.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="derived" data-title="Derived labels" data-short="Derived">
+        <header class="chapter-head">
+          <span class="chapter-num">08</span>
+          <div>
+            <h2>Labels are <em>computed, not guessed.</em></h2>
+          </div>
+        </header>
+
+        <div class="card-grid">
+          <div class="vcard"><span class="vcard-kicker">Primary</span><h3>label_primary</h3><p>1 if mdd_current = 1, onset inside the pre-specified window, and no bipolar or psychosis. The one label the paper reports.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Comparability</span><h3>label_epds13</h3><p>1 if EPDS total ≥13. A secondary label for comparison with the literature — never the truth.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Sensitivity</span><h3>label_epds10</h3><p>1 if EPDS total ≥10. Sensitivity analysis only.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Availability</span><h3>Three flags</h3><p>Audio: ≥4 of 6 tasks pass QC. Video: face in ≥80% frames. Text: ≥50 participant words.</p></div>
+        </div>
+
+        <div class="ledger-wrap">
+          <table class="ledger ledger-compact">
+            <thead><tr><th>Derived field</th><th>Definition</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">audio_snr_db</td><td>Estimated signal-to-noise ratio.</td></tr>
+              <tr><td class="mono">voiced_fraction</td><td>Proportion of voiced frames.</td></tr>
+              <tr><td class="mono">face_detect_rate</td><td>Proportion of frames with a face.</td></tr>
+              <tr><td class="mono">transcript_words</td><td>Participant word count only.</td></tr>
+              <tr><td class="mono">language_primary</td><td>Kannada · Hindi · English · mixed.</td></tr>
+              <tr><td class="mono">code_switch_rate</td><td>Switches per 100 words; exploratory.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="qc" data-title="Quality rules" data-short="Quality">
+        <header class="chapter-head">
+          <span class="chapter-num">09</span>
+          <div>
+            <h2>Six checks, <em>before imputation.</em></h2>
+          </div>
+        </header>
+
+        <div class="acc">
+          <details open><summary><em>01</em><span>Range checks at entry</span></summary><div class="acc-body"><p>Age 16–50, EPDS 0–30, gestational age 20–45 weeks, birthweight 500–6,000 g. Entry is blocked, not flagged after the fact.</p></div></details>
+          <details><summary><em>02</em><span>Logic checks</span></summary><div class="acc-body"><p>EPDS total equals the sum of items; preterm is consistent with gestational age; parity ≤ gravidity.</p></div></details>
+          <details><summary><em>03</em><span>Double entry</span></summary><div class="acc-body"><p>EPDS and PHQ-9 double-entered for 10% of forms; the discrepancy rate is reported, not hidden.</p></div></details>
+          <details><summary><em>04</em><span>Missingness report</span></summary><div class="acc-body"><p>By variable and site, before any imputation. Missingness is a result about the workflow.</p></div></details>
+          <details><summary><em>05</em><span>Restricted table</span></summary><div class="acc-body"><p>Separate encrypted storage with a different access list. The analysis dataset uses a flagged indicator only where ethically permissible.</p></div></details>
+          <details><summary><em>06</em><span>No free-text identifiers</span></summary><div class="acc-body"><p>Names, phone numbers and addresses live only in the linkage file held by the PI. The analysis dataset cannot be re-identified from its own fields.</p></div></details>
+        </div>
+      </section>
+
+      <section class="chapter" id="not" data-title="Not collected" data-short="Not collected">
+        <header class="chapter-head">
+          <span class="chapter-num">10</span>
+          <div>
+            <h2>What we <em>refuse to collect.</em></h2>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Variable</th><th>Reason</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Caste / religion</strong></td><td>Legally and politically sensitive; signal mediated by income and support; not justified for a clinical model.</td></tr>
+              <tr><td><strong>Husband’s occupation and income detail</strong></td><td>High non-response, indirect, privacy risk.</td></tr>
+              <tr><td><strong>Infant temperament · primary model</strong></td><td>Measured after birth; reverse causation.</td></tr>
+              <tr><td><strong>DNA / biomarkers</strong></td><td>Out of scope, no assay capacity, no added value at this stage.</td></tr>
+              <tr><td><strong>GPS location</strong></td><td>Not needed; privacy risk.</td></tr>
+              <tr><td><strong>Social media handles</strong></td><td>Not needed; privacy risk.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="body-text">Continue: <a href="architecture.html" style="border-bottom:1px solid var(--ink);">the system design</a> · <a href="consent.html" style="border-bottom:1px solid var(--ink);">the consent kit</a> · <a href="evaluation.html" style="border-bottom:1px solid var(--ink);">the experiment plan</a>.</p>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="doc-footer">
+  <div class="wrap">
+    <div class="doc-pager" data-pager></div>
+    <div class="dfoot-bottom"><p>PPD Screening · Research dossier · Vol. 1</p><p>Research prototype. Not a medical device. No data collected.</p><a href="contents.html">All documents →</a></div>
+  </div>
+</footer>
+
+<script src="doc.js?v=1"></script>
+</body>
+</html>

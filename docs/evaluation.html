@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiment plan — PPD Screening</title>
+<meta name="description" content="Six hypotheses, seven baselines, seventeen ablations, leakage controls and falsification tests for the PPD Screening study.">
+<meta name="theme-color" content="#F4EFE4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="doc.css?v=1">
+</head>
+<body class="doc-page" data-doc="evaluation">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="masthead" id="masthead">
+  <a class="brand" href="index.html" aria-label="PPD Screening — home"><span class="brand-mark" aria-hidden="true"></span><span>PPD Screening</span></a>
+  <nav class="doc-crumb" aria-label="Breadcrumb"><a href="index.html#dossier">Dossier</a><span class="sep" aria-hidden="true">/</span><span>Experiment plan</span></nav>
+  <div class="head-actions">
+    <a class="head-link" href="index.html">Home <span aria-hidden="true">↖</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label">Contents</span><span class="menu-btn-line" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-inner wrap">
+    <div class="menu-head"><p class="menu-kicker">Contents · Fourteen documents</p><button class="menu-close" id="menuClose" aria-label="Close contents">Close</button></div>
+    <div class="menu-catalogue" data-catalogue></div>
+    <div class="menu-foot"><a href="index.html">Home</a><a href="https://github.com/Abhinav-Prabhakar/PPDScreening" target="_blank" rel="noopener">Source ↗</a><a href="https://github.com/Abhinav-Prabhakar/PPDScreening/blob/main/CITATION.cff" target="_blank" rel="noopener">Cite ↗</a></div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="doc-hero">
+    <div class="wrap">
+      <div class="doc-hero-rule"><span>Document 05 · 13</span><span>Experiment plan · v0.1</span><span>Pre-registered before data</span></div>
+      <div class="doc-hero-grid">
+        <div class="doc-hero-copy">
+          <p class="doc-kicker">The estimand, the ablations, the exit</p>
+          <h1 class="doc-title">One comparison. <em>Seventeen ways to check it.</em></h1>
+          <p class="doc-lede">A pre-registered plan for deciding whether audio or text add anything to clinical data and EPDS — and for noticing, before publication, that the answer is an artefact.</p>
+          <div class="doc-tags"><span>6 hypotheses</span><span>7 baselines</span><span>17 ablations</span><span>5 falsification tests</span></div>
+        </div>
+        <aside class="doc-plate">
+          <div class="plate-top"><span>Estimand</span><span>05 / 13</span></div>
+          <p class="plate-num">05</p>
+          <svg class="plate-svg" viewBox="0 0 300 132" role="img" aria-label="Two overlapping ROC curves and the gap between them">
+            <g class="p-rule"><path d="M30 112h252M30 112V16"/></g>
+            <g class="p-ink"><path d="M30 112L282 16" stroke-dasharray="3 5"/></g>
+            <path class="p-ink" d="M30 112C88 112 92 64 132 48S214 24 282 16"/>
+            <path class="p-accent" d="M30 112C82 112 78 52 118 34S212 18 282 16"/>
+            <g class="p-accent"><path d="M118 34v-16" stroke-dasharray="2 3"/><circle cx="118" cy="34" r="2.6" fill="var(--accent)" stroke="none"/></g>
+            <text x="124" y="28">ΔAUROC</text>
+            <text x="30" y="126">0</text>
+            <text x="282" y="126" text-anchor="end">1 − specificity</text>
+            <text x="34" y="26">sensitivity</text>
+            <text x="168" y="94">baseline B3</text>
+            <text x="168" y="106" class="p-accent" style="fill:var(--accent)">full model</text>
+          </svg>
+          <dl class="plate-facts">
+            <div><dt>Primary</dt><dd>Full model vs B3</dd></div>
+            <div><dt>Operating point</dt><dd>Sensitivity 0.80</dd></div>
+            <div><dt>CI</dt><dd>2,000 bootstrap resamples</dd></div>
+            <div><dt>Test</dt><dd>Locked, touched once</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="doc-shell wrap">
+    <aside class="doc-index">
+      <p class="di-label">On this page</p>
+      <nav data-section-index></nav>
+      <div class="di-source"><p>Source record</p><span>Repository markdown · not the reading interface</span></div>
+    </aside>
+
+    <article class="doc-body">
+
+      <section class="chapter" id="hypotheses" data-title="Hypotheses" data-short="Hypotheses">
+        <header class="chapter-head">
+          <span class="chapter-num">01</span>
+          <div>
+            <h2>Six hypotheses. <em>One is expected to fail.</em></h2>
+            <p class="chapter-sub">H4 is a test we expect to fail, and it is not part of v1. Writing that down now is the point.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>ID</th><th>Hypothesis</th><th>Direction</th><th>Primary test</th></tr></thead>
+            <tbody>
+              <tr><td class="mono accent">H1</td><td><strong>Clinical + questionnaire beats questionnaire alone</strong></td><td class="mono">Positive</td><td>ΔAUROC</td></tr>
+              <tr><td class="mono accent">H2</td><td><strong>Adding audio beats clinical + questionnaire</strong></td><td class="mono">Positive</td><td>ΔAUROC · Δnet benefit</td></tr>
+              <tr><td class="mono accent">H3</td><td><strong>Adding text beats clinical + questionnaire + audio</strong></td><td class="mono">Positive</td><td>ΔAUROC</td></tr>
+              <tr><td class="mono">H4</td><td><strong>Adding video beats the best non-video model</strong> — exploratory v2 only</td><td class="mono">Equivalence ±0.03</td><td>ΔAUROC</td></tr>
+              <tr><td class="mono accent">H5</td><td><strong>Availability-aware gating holds performance when a modality is missing</strong></td><td class="mono">Non-inferiority</td><td>ΔAUROC within −0.02</td></tr>
+              <tr><td class="mono accent">H6</td><td><strong>The model can defer 20–30% of cases while retaining high PPV</strong></td><td class="mono">Descriptive</td><td>Risk–coverage · PPV</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <span class="callout-kicker">Why H4 is greyed out</span>
+          The best PPD result in the literature did not use video. Detecting ΔAUC ≥0.03 would need <strong>1,200–1,500 participants</strong>. Video is a pre-registered v2 ablation, not a v1 claim.
+        </div>
+      </section>
+
+      <section class="chapter" id="baselines" data-title="Baselines" data-short="Baselines">
+        <header class="chapter-head">
+          <span class="chapter-num">02</span>
+          <div>
+            <h2>The baseline every claim <em>must beat.</em></h2>
+            <p class="chapter-sub">Beating EPDS alone is not interesting. A good clinician already has EPDS. B3 is the realistic standard of care.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>ID</th><th>Baseline</th><th>Contents</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">B0</td><td>Prevalence only</td><td>No predictors; establishes the floor.</td></tr>
+              <tr><td class="mono">B1</td><td>EPDS alone</td><td>Total score; item-level in a sensitivity analysis.</td></tr>
+              <tr><td class="mono">B2</td><td>Clinical only</td><td>Prior depression, IPV, parity, delivery mode, support, income, education, age.</td></tr>
+              <tr><td class="mono accent">B3</td><td><strong>Clinical + EPDS</strong></td><td><strong>The realistic standard of care, augmented. The bar.</strong></td></tr>
+              <tr><td class="mono">B4</td><td>Clinical + EPDS + text</td><td>Text is expected to be the strongest media signal.</td></tr>
+              <tr><td class="mono">B5</td><td>Best single media modality + B3</td><td>Tests whether one modality suffices.</td></tr>
+              <tr><td class="mono accent">B6</td><td><strong>Clinical + EPDS + audio + text</strong></td><td><strong>v1 primary candidate. Video excluded.</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">Non-circularity rule</span>
+          The baseline must not contain EPDS items if EPDS is also the label. When the label is clinical diagnosis, EPDS may be a predictor. This is decided in the labelling workshop and frozen in the pre-registration.
+        </div>
+      </section>
+
+      <section class="chapter" id="ablations" data-title="Ablation matrix" data-short="Ablations">
+        <header class="chapter-head">
+          <span class="chapter-num">03</span>
+          <div>
+            <h2>Seventeen rows, <em>identical folds.</em></h2>
+            <p class="chapter-sub">Every row uses the same folds, seeds, preprocessing, calibration and threshold rule. Rows 15–17 separate a credible paper from a leaderboard entry.</p>
+          </div>
+        </header>
+
+        <div class="matrix" style="--cols:6" data-reveal>
+          <div class="mx-cell"><b>01</b>Tabular only · B2</div>
+          <div class="mx-cell"><b>02</b>Text only</div>
+          <div class="mx-cell"><b>03</b>Audio only</div>
+          <div class="mx-cell"><b>04</b>Video only</div>
+          <div class="mx-cell"><b>05</b>Tab + text</div>
+          <div class="mx-cell"><b>06</b>Tab + audio</div>
+          <div class="mx-cell"><b>07</b>Tab + video</div>
+          <div class="mx-cell acc"><b>08</b>Tab + text + audio · primary</div>
+          <div class="mx-cell"><b>09</b>Tab + text + video</div>
+          <div class="mx-cell"><b>10</b>Tab + audio + video</div>
+          <div class="mx-cell"><b>11</b>All four · fixed-weight late fusion</div>
+          <div class="mx-cell"><b>12</b>All four · learned availability gate</div>
+          <div class="mx-cell"><b>13</b>All four · early concat, parameter-matched</div>
+          <div class="mx-cell"><b>14</b>Leave-one-modality-out</div>
+          <div class="mx-cell i3"><b>15</b>Noise-modality control</div>
+          <div class="mx-cell i3"><b>16</b>Label-permutation control</div>
+          <div class="mx-cell i3"><b>17</b>Availability-stratified evaluation</div>
+        </div>
+
+        <div class="split">
+          <div class="split-keep">
+            <p class="split-label">Controls that catch capacity artefacts</p>
+            <h3>Noise modalities</h3>
+            <ul>
+              <li>Phase-scrambled audio with identical dimensions.</li>
+              <li>Shuffled video frames.</li>
+              <li>Random text embeddings.</li>
+              <li>If noise performs as well as signal, the model learned the pipeline.</li>
+            </ul>
+          </div>
+          <div class="split-cut">
+            <p class="split-label">Controls that catch leakage</p>
+            <h3>Permutation and splits</h3>
+            <ul>
+              <li>Label permutation must collapse to chance.</li>
+              <li>Patient-level splitting before any preprocessing.</li>
+              <li>Duplicate detection across datasets.</li>
+              <li>A metadata-only model must fail to predict the label.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="splits" data-title="Splits & leakage" data-short="Leakage">
+        <header class="chapter-head">
+          <span class="chapter-num">04</span>
+          <div>
+            <h2>Five ways to <em>leak the answer.</em></h2>
+            <p class="chapter-sub">Most published multimodal depression results do not survive these five checks. The plan assumes ours might not either.</p>
+          </div>
+        </header>
+
+        <div class="acc">
+          <details open><summary><em>01</em><span>Interviewer turns in the text model</span></summary><div class="acc-body"><p>Only participant speech enters the text model. Interviewer prompts alone yield <strong>~0.90 F1 on DAIC-WOZ</strong> — the model learns the interview, not the depression.</p></div></details>
+          <details><summary><em>02</em><span>EPDS audio or transcript in media features</span></summary><div class="acc-body"><p>The EPDS administration is not recorded. If it were, the questionnaire score would be inside the audio and the model would reconstruct the label from the test.</p></div></details>
+          <details><summary><em>03</em><span>Metadata as a feature</span></summary><div class="acc-body"><p>No file names, timestamps, site IDs, device or session order. A model must not be able to predict the label from metadata alone.</p></div></details>
+          <details><summary><em>04</em><span>Preprocessing before splitting</span></summary><div class="acc-body"><p>No augmentation, scaling or imputation fitted on the full dataset. Patient-level split happens before any transformation.</p></div></details>
+          <details><summary><em>05</em><span>Calling a re-cut dataset external validation</span></summary><div class="acc-body"><p>DAIC-WOZ → E-DAIC is <strong>not</strong> external validation: all 189 participants overlap. External means a second site, or at minimum a held-out language.</p></div></details>
+        </div>
+
+        <div class="stat-strip">
+          <div class="stat-cell"><span class="sn">189<span class="frac">/189</span></span><span class="sl">DAIC-WOZ participants in E-DAIC</span><span class="ss">“external” is the same people</span></div>
+          <div class="stat-cell"><span class="sn">5<span class="frac">/66</span></span><span class="sl">DAIC-WOZ studies reproduce</span><span class="ss">the replication problem is the field’s</span></div>
+          <div class="stat-cell"><span class="sn">0.49</span><span class="sl">AUC in the pre-registered null</span><span class="ss">speech study, 0 of 16 cells survived</span></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="power" data-title="Power" data-short="Power">
+        <header class="chapter-head">
+          <span class="chapter-num">05</span>
+          <div>
+            <h2>What it takes to see <em>a small difference.</em></h2>
+            <p class="chapter-sub">Approximate n for ΔAUROC at AUC₀ = 0.72, model correlation ≈0.8, α = 0.05 two-sided, power 0.80.</p>
+          </div>
+        </header>
+
+        <div class="bar-chart" data-reveal>
+          <div class="bar-row"><span class="bar-label">ΔAUROC 0.02</span><span class="bar-track"><span class="bar-fill" style="--w:100%"></span></span><span class="bar-value">~2,000</span></div>
+          <div class="bar-row"><span class="bar-label">ΔAUROC 0.03</span><span class="bar-track"><span class="bar-fill" style="--w:45%"></span></span><span class="bar-value">~900</span></div>
+          <div class="bar-row"><span class="bar-label">ΔAUROC 0.05</span><span class="bar-track"><span class="bar-fill acc" style="--w:16%"></span></span><span class="bar-value">~320</span></div>
+        </div>
+
+        <p class="body-text">The planned validation cohort is <strong>550–750 women</strong>, giving roughly 100 interview-confirmed cases and power for ΔAUROC ≥0.05. At n≈300 the study is powered only for large increments. The pilot at 120–150 is an estimation study, not a hypothesis test.</p>
+
+        <div class="callout">
+          <span class="callout-kicker">If n is smaller than planned</span>
+          Pre-specify an estimation framing; pre-specify equivalence for video with a wide margin; pool sites with site as a random effect; extend recruitment — <strong>not</strong> model complexity. Use <code>pmsampsize</code> (Riley criteria), not 10 events per variable.
+        </div>
+      </section>
+
+      <section class="chapter" id="triage" data-title="Calibration & triage" data-short="Triage">
+        <header class="chapter-head">
+          <span class="chapter-num">06</span>
+          <div>
+            <h2>A probability is not <em>a next step.</em></h2>
+            <p class="chapter-sub">Three pre-registered bands turn a score into an action. The middle band is allowed to say “insufficient information”.</p>
+          </div>
+        </header>
+
+        <div class="clock-grid">
+          <div class="clock-cell"><span class="ct">p &lt; 0.15</span><span class="ctime">Routine</span><p>Routine follow-up; no additional action. Never reassurance; never “well”.</p></div>
+          <div class="clock-cell"><span class="ct">0.15 ≤ p ≤ 0.45</span><span class="ctime">Review</span><p>Insufficient information — clinician review. The abstention band is a feature.</p></div>
+          <div class="clock-cell"><span class="ct">p &gt; 0.45</span><span class="ctime">Refer</span><p>Refer for assessment. The model does not diagnose; the clinician decides.</p></div>
+        </div>
+
+        <div class="ledger-wrap">
+          <table class="ledger ledger-compact">
+            <thead><tr><th>Report at the operating point</th><th>Why</th></tr></thead>
+            <tbody>
+              <tr><td>Deferral rate</td><td>How much work the triage band actually removes.</td></tr>
+              <tr><td>PPV in the high band</td><td>The number a clinician uses to trust a referral.</td></tr>
+              <tr><td>Risk–coverage curve</td><td>Performance as the flagged fraction changes.</td></tr>
+              <tr><td>Mondrian conformal coverage</td><td>By language and class; not just overall.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="body-text">Calibration set: ~100 patients reserved. Isotonic only if calibration n ≥500; otherwise temperature scaling or Platt. </p>
+      </section>
+
+      <section class="chapter" id="explain" data-title="Explainability" data-short="Explain">
+        <header class="chapter-head">
+          <span class="chapter-num">07</span>
+          <div>
+            <h2>An explanation that <em>changes nothing</em> is decoration.</h2>
+          </div>
+        </header>
+
+        <div class="split">
+          <div class="split-keep">
+            <p class="split-label">Primary</p>
+            <h3>Grouped permutation importance</h3>
+            <ul>
+              <li>By modality block, with bootstrap CIs.</li>
+              <li>Computed on held-out patients, not training data.</li>
+              <li>Fidelity check: deletion and insertion on top-k features.</li>
+              <li>If removing it does not change the prediction, it is not an explanation.</li>
+            </ul>
+          </div>
+          <div class="split-cut">
+            <p class="split-label">Banned from the main paper</p>
+            <h3>Heatmaps as proof</h3>
+            <ul>
+              <li>Saliency figures presented as explanations.</li>
+              <li>Attention maps described as causal.</li>
+              <li>Any explanation that is not tested for fidelity.</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="body-text">Secondary: SHAP for tabular features and counterfactual examples for the clinician report. Descriptive, labelled as such, and never used to claim mechanism.</p>
+      </section>
+
+      <section class="chapter" id="falsify" data-title="Falsification" data-short="Falsify">
+        <header class="chapter-head">
+          <span class="chapter-num">08</span>
+          <div>
+            <h2>Five results that <em>end the claim.</em></h2>
+            <p class="chapter-sub">Written now so they cannot be rationalised later. Each one is a result, not a failure — provided it was pre-registered.</p>
+          </div>
+        </header>
+
+        <div class="timeline">
+          <div class="tl-row"><span class="tl-time">F1</span><div class="tl-body"><h3>No modality beats B3</h3><p>The media add nothing beyond clinical + EPDS, with a CI excluding zero. <b>Report it.</b></p></div></div>
+          <div class="tl-row"><span class="tl-time">F2</span><div class="tl-body"><h3>The noise control matches the real modality</h3><p>The model is exploiting capacity, not signal. <b>Stop and fix.</b></p></div></div>
+          <div class="tl-row"><span class="tl-time">F3</span><div class="tl-body"><h3>Performance collapses under patient-level splitting</h3><p>Leakage. <b>Stop and fix.</b></p></div></div>
+          <div class="tl-row"><span class="tl-time">F4</span><div class="tl-body"><h3>Audio quality, language or site explains it</h3><p>Not a depression signal. <b>Report the confound.</b></p></div></div>
+          <div class="tl-row"><span class="tl-time">F5</span><div class="tl-body"><h3>Labels cannot be collected reliably</h3><p>κ below target. The study cannot proceed to modelling. <b>Fix the labels first.</b></p></div></div>
+        </div>
+
+        <div class="quote-block">
+          <p>A paper with thirty comparisons and no correction is a red flag, not a contribution.</p>
+          <cite>Experiment plan · one primary comparison</cite>
+        </div>
+
+        <p class="body-text">Continue: <a href="architecture.html" style="border-bottom:1px solid var(--ink);">the system design</a> · <a href="data.html" style="border-bottom:1px solid var(--ink);">the data dictionary</a> · <a href="protocol.html" style="border-bottom:1px solid var(--ink);">the clinical protocol</a>.</p>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="doc-footer">
+  <div class="wrap">
+    <div class="doc-pager" data-pager></div>
+    <div class="dfoot-bottom"><p>PPD Screening · Research dossier · Vol. 1</p><p>Research prototype. Not a medical device. No data collected.</p><a href="contents.html">All documents →</a></div>
+  </div>
+</footer>
+
+<script src="doc.js?v=1"></script>
+</body>
+</html>

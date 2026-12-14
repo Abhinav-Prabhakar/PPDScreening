@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project charter — PPD Screening</title>
+<meta name="description" content="The mission, principles, scope and refusal list for the PPD Screening project.">
+<meta name="theme-color" content="#F4EFE4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="doc.css?v=1">
+</head>
+<body class="doc-page" data-doc="charter">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="masthead" id="masthead">
+  <a class="brand" href="index.html" aria-label="PPD Screening — home">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>PPD Screening</span>
+  </a>
+  <nav class="doc-crumb" aria-label="Breadcrumb">
+    <a href="index.html#dossier">Dossier</a>
+    <span class="sep" aria-hidden="true">/</span>
+    <span>Project charter</span>
+  </nav>
+  <div class="head-actions">
+    <a class="head-link" href="index.html">Home <span aria-hidden="true">↖</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+      <span class="menu-btn-label">Contents</span>
+      <span class="menu-btn-line" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-inner wrap">
+    <div class="menu-head">
+      <p class="menu-kicker">Contents · Fourteen documents</p>
+      <button class="menu-close" id="menuClose" aria-label="Close contents">Close</button>
+    </div>
+    <div class="menu-catalogue" data-catalogue></div>
+    <div class="menu-foot">
+      <a href="index.html">Home</a>
+      <a href="https://github.com/Abhinav-Prabhakar/PPDScreening" target="_blank" rel="noopener">Source ↗</a>
+      <a href="https://github.com/Abhinav-Prabhakar/PPDScreening/blob/main/CITATION.cff" target="_blank" rel="noopener">Cite ↗</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="doc-hero">
+    <div class="wrap">
+      <div class="doc-hero-rule">
+        <span>Document 03 · 13</span>
+        <span>Project charter</span>
+        <span>Living document · December 2026</span>
+      </div>
+      <div class="doc-hero-grid">
+        <div class="doc-hero-copy">
+          <p class="doc-kicker">Mission, scope, refusals</p>
+          <h1 class="doc-title">Clinical authority is <em>non-negotiable.</em></h1>
+          <p class="doc-lede">Build and rigorously evaluate a decision-support system that helps Indian clinicians identify postpartum depression earlier and more equitably — without diagnosing, without replacing judgement, and without requiring a tertiary hospital.</p>
+          <div class="doc-tags">
+            <span>Charter</span>
+            <span>10 principles</span>
+            <span>12-month scope</span>
+            <span>3 decision records</span>
+          </div>
+        </div>
+        <aside class="doc-plate">
+          <div class="plate-top"><span>Charter</span><span>03 / 13</span></div>
+          <p class="plate-num">03</p>
+          <svg class="plate-svg" viewBox="0 0 300 132" role="img" aria-label="Ten principles arranged as a compass">
+            <g class="p-rule">
+              <circle cx="150" cy="66" r="48"/>
+              <circle cx="150" cy="66" r="32" stroke-dasharray="1 5"/>
+              <path d="M150 8v18M150 106v18M92 66H74M226 66h-18"/>
+            </g>
+            <g class="p-ink">
+              <path d="M150 66l-17-34 17 12 17-12z"/>
+            </g>
+            <g class="p-accent">
+              <path d="M150 66l17 34-17-12-17 12z"/>
+              <circle cx="150" cy="66" r="2.4" fill="var(--accent)" stroke="none"/>
+            </g>
+            <g>
+              <text x="150" y="4" text-anchor="middle">1 · clinician</text>
+              <text x="150" y="130" text-anchor="middle">10 · no synthetic claims</text>
+              <text x="4" y="69">safety</text>
+              <text x="296" y="69" text-anchor="end">labels</text>
+            </g>
+            <g class="p-rule">
+              <path d="M150 66l-34 7M150 66l34-7M150 66l-12 35M150 66l12-35"/>
+            </g>
+          </svg>
+          <dl class="plate-facts">
+            <div><dt>Gap</dt><dd>Data, labels, incremental value</dd></div>
+            <div><dt>v1</dt><dd>Clinical + audio + text</dd></div>
+            <div><dt>Never</dt><dd>Autonomous diagnosis</dd></div>
+            <div><dt>Status</dt><dd>Living · v0.1</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="doc-shell wrap">
+    <aside class="doc-index">
+      <p class="di-label">On this page</p>
+      <nav data-section-index></nav>
+      <div class="di-source"><p>Source record</p><span>Repository markdown · not the reading interface</span></div>
+    </aside>
+
+    <article class="doc-body">
+
+      <section class="chapter" id="mission" data-title="Mission" data-short="Mission">
+        <header class="chapter-head">
+          <span class="chapter-num">01</span>
+          <div>
+            <h2>The contribution is not <em>“four models fused.”</em></h2>
+            <p class="chapter-sub">It is evidence about which signals carry incremental clinical information in Indian postpartum women, under realistic missing-data and workflow constraints.</p>
+          </div>
+        </header>
+
+        <div class="quote-block">
+          <p>Help clinicians identify postpartum depression earlier and more equitably — without diagnosing, without replacing clinical judgement, and without requiring a tertiary hospital.</p>
+          <cite>Mission · project charter</cite>
+        </div>
+
+        <p class="body-text">The question is not whether a model can be built. It is whether any added modality improves screening over a validated questionnaire, in a population where that has never been measured — and whether the answer survives a leakage-free evaluation.</p>
+
+        <div class="stat-strip">
+          <div class="stat-cell"><span class="sn">22<sup>%</sup></span><span class="sl">screen positive in India</span><span class="ss">38 studies · 20,043 women</span></div>
+          <div class="stat-cell"><span class="sn">12.5–18<sup>%</sup></span><span class="sl">interview-confirmed</span><span class="ss">the label ceiling matters</span></div>
+          <div class="stat-cell"><span class="sn">0</span><span class="sl">validated Indian-language PPD voice models</span><span class="ss">no published, clinically anchored system</span></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="gap" data-title="The gap" data-short="Gap">
+        <header class="chapter-head">
+          <span class="chapter-num">02</span>
+          <div>
+            <h2>The gap is not <em>a missing model.</em></h2>
+          </div>
+        </header>
+
+        <div class="card-grid">
+          <div class="vcard"><span class="vcard-kicker">Practice</span><h3>Screening is inconsistent.</h3><p>Where it exists, it is often a single verbal question, administered differently by every worker.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Setting</span><h3>Tertiary clinics remove the mild band.</h3><p>Psychiatric hospitals see severe cases, so mild and moderate PPD is invisible to the system that would study it.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Tools</span><h3>Validated, then inconsistently used.</h3><p>EPDS and PHQ-9 exist, but translations, cut-offs and referral pathways vary by site.</p></div>
+          <div class="vcard vcard-accent"><span class="vcard-kicker">Evidence</span><h3>No Indian-language system.</h3><p>There is no published, clinically validated voice or video screening system for PPD in Indian languages.</p></div>
+        </div>
+
+        <div class="callout">
+          <span class="callout-kicker">Diagnosis of the gap</span>
+          A lack of <strong>representative data</strong>, <strong>defensible labels</strong>, and <strong>evidence of incremental clinical value</strong> — not a lack of architectures.
+        </div>
+      </section>
+
+      <section class="chapter" id="building" data-title="What we build" data-short="Build">
+        <header class="chapter-head">
+          <span class="chapter-num">03</span>
+          <div>
+            <h2>A clinician-in-the-loop <em>screening aid.</em></h2>
+            <p class="chapter-sub">Four optional inputs. One calibrated output. A human makes the decision.</p>
+          </div>
+        </header>
+
+        <div class="card-grid">
+          <div class="vcard"><span class="vcard-kicker">Input 01</span><h3>Clinical / tabular</h3><p>Obstetric history, prior psychiatric history, psychosocial risk factors and questionnaire scores.</p><span class="vfoot">8–12 pre-specified variables</span></div>
+          <div class="vcard"><span class="vcard-kicker">Input 02</span><h3>Audio</h3><p>A short structured speech sample, analysed for acoustic and linguistic markers.</p><span class="vfoot">~6 min · 5 tasks</span></div>
+          <div class="vcard"><span class="vcard-kicker">Input 03</span><h3>Text</h3><p>Transcribed participant turns, analysed for symptom content and expression.</p><span class="vfoot">Human transcript at research scale</span></div>
+          <div class="vcard vcard-dark"><span class="vcard-kicker">Input 04</span><h3>Video — not v1</h3><p>Optional facial behaviour and movement features. A pre-registered v2 ablation that must earn its place.</p><span class="vfoot">Excluded from primary analysis</span></div>
+        </div>
+
+        <h4>The output is evidence, not a verdict</h4>
+        <div class="flow">
+          <div class="flow-node"><h4>01</h4><p>Calibrated probability</p><small>with an uncertainty statement</small></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-node"><h4>02</h4><p>Contributors and missing inputs</p><small>modalities, quality, availability</small></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-node"><h4>03</h4><p>Plain-language factors</p><small>the three cues that moved the score</small></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-node"><h4>04</h4><p>Suggested next step</p><small>routine · clinician review · urgent</small></div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="flow-node"><h4>05</h4><p>What it cannot tell you</p><small>an explicit limits section</small></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="not" data-title="What we refuse" data-short="Refuse">
+        <header class="chapter-head">
+          <span class="chapter-num">04</span>
+          <div>
+            <h2>What we are <em>not building.</em></h2>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Not this</th><th>Why</th></tr></thead>
+            <tbody>
+              <tr><td><strong>An autonomous diagnostic tool</strong></td><td>No regulatory pathway, no evidence base, unsafe.</td></tr>
+              <tr><td><strong>A consumer app that tells a mother her score</strong></td><td>Risk of harm, no clinical backup.</td></tr>
+              <tr><td><strong>A chatbot therapist</strong></td><td>Different product, different evidence requirements.</td></tr>
+              <tr><td><strong>A replacement for EPDS / PHQ-9</strong></td><td>Questionnaires are cheap, validated and trusted; we augment them.</td></tr>
+              <tr><td><strong>A video-first system</strong></td><td>The most intrusive and least proven modality; it must earn its place.</td></tr>
+              <tr><td><strong>A “4-modality transformer” as the contribution</strong></td><td>Architecture is not the novelty; clinical evidence is.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="principles" data-title="Principles" data-short="Principles">
+        <header class="chapter-head">
+          <span class="chapter-num">05</span>
+          <div>
+            <h2>Ten rules <em>we do not bend.</em></h2>
+          </div>
+        </header>
+
+        <div class="card-grid principles">
+          <div class="vcard"><span class="vcard-kicker">01 · Authority</span><h3>The clinician decides.</h3><p>The system makes a good clinician faster and a rushed clinician harder to fool. It does not replace either.</p></div>
+          <div class="vcard"><span class="vcard-kicker">02 · Reassurance</span><h3>Low risk is not “well”.</h3><p>No diagnosis, no reassurance. The tool must never be used to rule out.</p></div>
+          <div class="vcard"><span class="vcard-kicker">03 · Missing data</span><h3>Degrade gracefully.</h3><p>Any subset of modalities must produce a usable output with honest confidence.</p></div>
+          <div class="vcard"><span class="vcard-kicker">04 · Abstention</span><h3>“I don’t know” is an output.</h3><p>“Insufficient information — refer for assessment” is valid and often correct.</p></div>
+          <div class="vcard"><span class="vcard-kicker">05 · Labels</span><h3>Labels before models.</h3><p>No modelling until the reference standard, severity bands, blinding and adjudication are written down.</p></div>
+          <div class="vcard"><span class="vcard-kicker">06 · Language</span><h3>Kannada and Hindi are first-class.</h3><p>Not translations added later. Code-switching is the norm, not an edge case.</p></div>
+          <div class="vcard"><span class="vcard-kicker">07 · Privacy</span><h3>Audio and video are identifiable.</h3><p>On-device or in-country processing, minimum retention, no WhatsApp, no cloud sync by default.</p></div>
+          <div class="vcard"><span class="vcard-kicker">08 · Safety</span><h3>A pathway, not a classifier.</h3><p>A suicide disclosure triggers a human protocol, independent of any model output.</p></div>
+          <div class="vcard"><span class="vcard-kicker">09 · Reporting</span><h3>Report what does not work.</h3><p>Negative and null results are part of the contribution.</p></div>
+          <div class="vcard vcard-accent"><span class="vcard-kicker">10 · Synthetic data</span><h3>Code, not claims.</h3><p>Synthetic data develops the pipeline; it never validates the clinical claim.</p></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="scope" data-title="Scope" data-short="Scope">
+        <header class="chapter-head">
+          <span class="chapter-num">06</span>
+          <div>
+            <h2>The first twelve months.</h2>
+          </div>
+        </header>
+
+        <div class="split">
+          <div class="split-keep">
+            <p class="split-label">In scope</p>
+            <h3>What the quarter buys</h3>
+            <ul>
+              <li>Systematic literature review and gap analysis.</li>
+              <li>Clinical protocol and labelling manual.</li>
+              <li>Ethics submissions at 2–4 sites.</li>
+              <li>Pilot data collection, n≈120–150.</li>
+              <li>Public-dataset pipelines for audio, text and clinical baselines.</li>
+              <li>A written pre-registration of the primary analysis.</li>
+            </ul>
+          </div>
+          <div class="split-cut">
+            <p class="split-label">Out of scope</p>
+            <h3>What we refuse to promise</h3>
+            <ul>
+              <li>A validated clinical product.</li>
+              <li>Regulatory clearance.</li>
+              <li>A prospective randomised trial.</li>
+              <li>Deployment at scale.</li>
+              <li>Claims of diagnostic accuracy in the Indian population.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">The boundary</span>
+          A research prototype is not a product. The gap between them is regulatory, security and monitoring work — not cosmetic.
+        </div>
+      </section>
+
+      <section class="chapter" id="success" data-title="Success" data-short="Success">
+        <header class="chapter-head">
+          <span class="chapter-num">07</span>
+          <div>
+            <h2>Success, <em>dated.</em></h2>
+          </div>
+        </header>
+
+        <div class="phase-rail">
+          <div class="phase"><em>6 months</em><h3>Foundations</h3><p>Literature matrix ≥60 papers. Labelling manual signed by ≥2 psychiatrists. IEC submitted. Clinical baseline reproduced. Pilot protocol tested with 3 volunteers.</p></div>
+          <div class="phase"><em>12 months</em><h3>Proof of fieldwork</h3><p>≥120 participants, ≥70% usable recordings, ≥20% mild. Audio and text pipelines benchmarked. Pre-registration written. One manuscript submitted. Video go/no-go.</p></div>
+          <div class="phase"><em>24 months</em><h3>Proof of evaluation</h3><p>Main study complete or underway at ≥2 sites. External validation at a held-out site. A paper on incremental value of each modality over questionnaire-only.</p></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="log" data-title="Decision log" data-short="Log">
+        <header class="chapter-head">
+          <span class="chapter-num">08</span>
+          <div>
+            <h2>Decisions have <em>dates and owners.</em></h2>
+            <p class="chapter-sub">A decision without both is a wish.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Date</th><th>Decision</th><th>Rationale</th><th>Owner</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">2026-12-14</td><td><strong>Reference standard is clinical diagnosis, not EPDS.</strong></td><td>EPDS as both input and target is circular.</td><td class="mono">Clinical lead</td></tr>
+              <tr><td class="mono">2026-12-14</td><td><strong>Video is optional and must prove incremental value.</strong></td><td>Ethical cost and weak evidence.</td><td class="mono">ML lead</td></tr>
+              <tr><td class="mono">2026-12-14</td><td><strong>No model development before the labelling manual.</strong></td><td>Avoids an unfalsifiable target.</td><td class="mono">Team</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="body-text">Continue: <a href="protocol.html" style="border-bottom:1px solid var(--ink);">how the charter becomes a protocol</a> · <a href="plan.html" style="border-bottom:1px solid var(--ink);">the master plan</a>.</p>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="doc-footer">
+  <div class="wrap">
+    <div class="doc-pager" data-pager></div>
+    <div class="dfoot-bottom">
+      <p>PPD Screening · Research dossier · Vol. 1</p>
+      <p>Research prototype. Not a medical device. No data collected.</p>
+      <a href="contents.html">All documents →</a>
+    </div>
+  </div>
+</footer>
+
+<script src="doc.js?v=1"></script>
+</body>
+</html>

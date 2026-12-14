@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinical protocol — PPD Screening</title>
+<meta name="description" content="Eligibility, index tests, blinded reference standard, sample size, safety and limitations for the PPD Screening diagnostic accuracy study.">
+<meta name="theme-color" content="#F4EFE4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="doc.css?v=1">
+</head>
+<body class="doc-page" data-doc="protocol">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="masthead" id="masthead">
+  <a class="brand" href="index.html" aria-label="PPD Screening — home"><span class="brand-mark" aria-hidden="true"></span><span>PPD Screening</span></a>
+  <nav class="doc-crumb" aria-label="Breadcrumb"><a href="index.html#dossier">Dossier</a><span class="sep" aria-hidden="true">/</span><span>Clinical protocol</span></nav>
+  <div class="head-actions">
+    <a class="head-link" href="index.html">Home <span aria-hidden="true">↖</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label">Contents</span><span class="menu-btn-line" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-inner wrap">
+    <div class="menu-head"><p class="menu-kicker">Contents · Fourteen documents</p><button class="menu-close" id="menuClose" aria-label="Close contents">Close</button></div>
+    <div class="menu-catalogue" data-catalogue></div>
+    <div class="menu-foot"><a href="index.html">Home</a><a href="https://github.com/Abhinav-Prabhakar/PPDScreening" target="_blank" rel="noopener">Source ↗</a><a href="https://github.com/Abhinav-Prabhakar/PPDScreening/blob/main/CITATION.cff" target="_blank" rel="noopener">Cite ↗</a></div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="doc-hero">
+    <div class="wrap">
+      <div class="doc-hero-rule"><span>Document 04 · 13</span><span>Clinical protocol · v0.2</span><span>For clinical co-author review</span></div>
+      <div class="doc-hero-grid">
+        <div class="doc-hero-copy">
+          <p class="doc-kicker">Who is in, what is measured, against what</p>
+          <h1 class="doc-title">A narrow question, <em>answered properly.</em></h1>
+          <p class="doc-lede">A prospective diagnostic accuracy study in Indian postpartum women. Blinded interview is the truth. Everything else — audio, text, video, questionnaire — is a test of whether the truth can be reached sooner.</p>
+          <div class="doc-tags"><span>Protocol</span><span>Two to four sites</span><span>550–750 women</span><span>Silent phase</span></div>
+        </div>
+        <aside class="doc-plate">
+          <div class="plate-top"><span>Design</span><span>04 / 13</span></div>
+          <p class="plate-num">04</p>
+          <svg class="plate-svg" viewBox="0 0 300 132" role="img" aria-label="Index assessment flows to a blinded reference interview within 14 days">
+            <g class="p-paper"><rect x="8" y="30" width="94" height="60"/><rect x="196" y="30" width="96" height="60"/></g>
+            <g class="p-ink"><path d="M22 46h58M22 56h44M22 66h52M22 76h34"/><path d="M210 46h58M210 56h44M210 66h52M210 76h34"/></g>
+            <g class="p-accent">
+              <path d="M108 60h74" stroke-dasharray="3 4"/>
+              <path d="M176 55l8 5-8 5"/>
+            </g>
+            <g class="p-ink">
+              <path d="M155 60v-12"/><path d="M149 54l6-6 6 6"/>
+            </g>
+            <text x="8" y="24">index · day 0</text>
+            <text x="196" y="24">reference · ≤14 d</text>
+            <text x="118" y="86">blind</text>
+            <text x="112" y="104">no EPDS · no audio · no model</text>
+            <g class="p-rule"><path d="M8 116h284"/></g>
+            <text x="8" y="128">one visit</text>
+            <text x="292" y="128" text-anchor="end">κ ≥ 0.70</text>
+          </svg>
+          <dl class="plate-facts">
+            <div><dt>Label</dt><dd>DSM-5-TR MDE, peripartum onset</dd></div>
+            <div><dt>Window</dt><dd>6–12 weeks primary</dd></div>
+            <div><dt>Standard</dt><dd>MINI-Plus or SCID-5-RV</dd></div>
+            <div><dt>Reporting</dt><dd>STARD 2015 · TRIPOD+AI</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="doc-shell wrap">
+    <aside class="doc-index">
+      <p class="di-label">On this page</p>
+      <nav data-section-index></nav>
+      <div class="di-source"><p>Source record</p><span>Repository markdown · not the reading interface</span></div>
+    </aside>
+
+    <article class="doc-body">
+
+      <section class="chapter" id="question" data-title="The question" data-short="Question">
+        <header class="chapter-head">
+          <span class="chapter-num">01</span>
+          <div>
+            <h2>Does any of this <em>add anything?</em></h2>
+            <p class="chapter-sub">Not “can a model be trained”. Whether audio, text or video improve identification over a strong clinical + EPDS baseline, against a blinded diagnosis.</p>
+          </div>
+        </header>
+
+        <p class="chapter-lead">The study exists to test one increment: the value a modality adds to what a good clinician already has. Everything else is secondary.</p>
+
+        <div class="stat-strip">
+          <div class="stat-cell"><span class="sn">22<sup>%</sup></span><span class="sl">screen positive in India</span><span class="ss">38 studies · 20,043 women</span></div>
+          <div class="stat-cell"><span class="sn">12.5–18<sup>%</sup></span><span class="sl">interview-confirmed</span><span class="ss">the prevalence the sample must carry</span></div>
+          <div class="stat-cell"><span class="sn">18.6<sup>%</sup></span><span class="sl">of maternal deaths in Kerala</span><span class="ss">suicide, 2019–20</span></div>
+          <div class="stat-cell"><span class="sn">0</span><span class="sl">Indian-language voice models</span><span class="ss">clinically anchored and validated</span></div>
+        </div>
+
+        <div class="split">
+          <div class="split-keep"><p class="split-label">Primary objective</p><h3>Estimate ΔAUROC</h3><p class="body-text">Full model (clinical + EPDS + audio + text, optional video) versus clinical risk + EPDS, against a blinded clinical reference diagnosis.</p></div>
+          <div class="split-keep"><p class="split-label">Secondary</p><h3>Make it usable</h3><p class="body-text">Sensitivity, specificity, PPV, NPV and calibration at pre-specified thresholds; the value of each modality; performance without video; performance by language and site; acceptability of the recording.</p></div>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">The design in one line</span>
+          A prospective, cross-sectional diagnostic accuracy study with a nested feasibility cohort and optional six-month follow-up. <strong>Phase 1 is silent:</strong> no model output reaches a clinician or a mother.
+        </div>
+      </section>
+
+      <section class="chapter" id="who" data-title="Who is in" data-short="Eligibility">
+        <header class="chapter-head">
+          <span class="chapter-num">02</span>
+          <div>
+            <h2>Recruit where <em>mild PPD actually sits.</em></h2>
+            <p class="chapter-sub">A psychiatric hospital cannot supply this sample. It sees the severe tail and redirects the mild band to primary care.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Site type</th><th>What it contributes</th><th>Why it is there</th></tr></thead>
+            <tbody>
+              <tr><td><strong>BBMP UPHC / maternity home</strong></td><td>Mild, public, high volume</td><td>Immunisation queues hold the population that never reaches psychiatry.</td></tr>
+              <tr><td><strong>Private maternity OPD</strong></td><td>Moderate, insured, high volume</td><td>Adds the spectrum that public-only sampling misses.</td></tr>
+              <tr><td><strong>NIMHANS perinatal psychiatry</strong></td><td>Severe anchor · supervision</td><td>Reference standard and clinical oversight — <em>not</em> the recruitment engine.</td></tr>
+              <tr><td><strong>Community / HBNC via ASHA</strong></td><td>Home-based, harder to reach</td><td>Where feasible; tests the workflow the tool is actually for.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="split">
+          <div class="split-keep">
+            <p class="split-label">Inclusion</p>
+            <h3>Four conditions</h3>
+            <ul>
+              <li>Age 18 or older — under-18 mothers are excluded from Phase 1.</li>
+              <li>Delivered within the last 12 months.</li>
+              <li>Able to converse in Kannada, Hindi or English.</li>
+              <li>Written informed consent; audio agreed, video separately.</li>
+            </ul>
+          </div>
+          <div class="split-cut">
+            <p class="split-label">Exclusion</p>
+            <h3>Five stop rules</h3>
+            <ul>
+              <li>Current psychosis or mania.</li>
+              <li>Severe medical illness precluding interview.</li>
+              <li>Infant loss or stillbirth in the index pregnancy — separate protocol.</li>
+              <li>Unable to consent.</li>
+              <li>Previously enrolled in the same study.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <span class="callout-kicker">Spectrum bias, stated in advance</span>
+          Psychiatric recruitment alone is excluded by design. If the sample is recruited only where severe cases present, the model learns the hospital, not the depression.
+        </div>
+      </section>
+
+      <section class="chapter" id="visit" data-title="The visit" data-short="Visit">
+        <header class="chapter-head">
+          <span class="chapter-num">03</span>
+          <div>
+            <h2>Forty-five minutes, <em>then the truth.</em></h2>
+            <p class="chapter-sub">One index visit, one blinded interview within 14 days, and optional follow-up at three and six months.</p>
+          </div>
+        </header>
+
+        <div class="timeline">
+          <div class="tl-row"><span class="tl-time">Min 0–8</span><div class="tl-body"><h3>Eligibility and consent</h3><p>Private space. Female RA. Teach-back on the four consent decisions. No family pressure; the woman must be able to decline alone.</p></div></div>
+          <div class="tl-row"><span class="tl-time">Min 8–20</span><div class="tl-body"><h3>Clinical and demographic CRF</h3><p>Obstetric history, prior depression, IPV, support, sleep, parity, delivery, preterm, income, education. <b>Eight to twelve pre-specified variables.</b></p></div></div>
+          <div class="tl-row"><span class="tl-time">Min 20–32</span><div class="tl-body"><h3>EPDS · PHQ-9 · GAD-7</h3><p>RA-administered where literacy is low. <b>The EPDS administration is never recorded</b> — it would leak the label into the media.</p></div></div>
+          <div class="tl-row"><span class="tl-time">Min 32–42</span><div class="tl-body"><h3>Audio elicitation · five tasks</h3><p>Free narrative, optional birth narrative, picture description, reading passage, phonation and counting. <b>About six minutes of speech.</b></p></div></div>
+          <div class="tl-row"><span class="tl-time">Min 42–45</span><div class="tl-body"><h3>Safety check · reimbursement</h3><p>Item 10 and any disclosure handled before the woman leaves. ₹300–500 plus travel, disclosed in the consent form.</p></div></div>
+          <div class="tl-row"><span class="tl-time">Day ≤14</span><div class="tl-body"><h3>Blinded reference interview</h3><p>MINI-Plus or SCID-5-RV, in the participant’s language. Lifetime mania and psychosis modules. Severity per the labelling manual. <b>10% double-rated.</b></p></div></div>
+          <div class="tl-row"><span class="tl-time">Month 3 · 6</span><div class="tl-body"><h3>Optional follow-up</h3><p>EPDS, PHQ-9, service use and a brief audio sample. Exploratory; not the primary objective.</p></div></div>
+        </div>
+
+        <div class="figure" data-reveal>
+          <svg viewBox="0 0 900 210" role="img" aria-label="Blinding: the index assessor and the reference assessor never see each other’s data">
+            <g class="f-ink"><rect x="20" y="34" width="200" height="120"/><rect x="680" y="34" width="200" height="120"/></g>
+            <text x="34" y="24">RA · index assessor</text>
+            <text x="694" y="24">clinician · reference assessor</text>
+            <g>
+              <text x="36" y="58" fill="var(--ink)">EPDS · PHQ-9 · GAD-7</text>
+              <text x="36" y="76" fill="var(--ink)">clinical CRF</text>
+              <text x="36" y="94" fill="var(--ink)">five audio tasks</text>
+              <text x="36" y="112" fill="var(--ink)">optional video</text>
+              <text x="36" y="136">does not know the diagnosis</text>
+            </g>
+            <g>
+              <text x="696" y="58" fill="var(--ink)">MINI-Plus / SCID-5-RV</text>
+              <text x="696" y="76" fill="var(--ink)">lifetime mania + psychosis</text>
+              <text x="696" y="94" fill="var(--ink)">severity · functional impact</text>
+              <text x="696" y="136">does not see scores, audio or model</text>
+            </g>
+            <g class="f-accent">
+              <path d="M220 94h120" stroke-dasharray="3 5"/><path d="M336 89l8 5-8 5"/>
+              <path d="M560 94h120" stroke-dasharray="3 5"/><path d="M676 89l8 5-8 5"/>
+            </g>
+            <g class="f-ink">
+              <rect x="348" y="62" width="204" height="64" fill="var(--paper-2)"/>
+              <path d="M348 62h204M348 126h204"/>
+            </g>
+            <text x="450" y="82" text-anchor="middle" class="big">linkage key</text>
+            <text x="450" y="98" text-anchor="middle">held by the PI</text>
+            <text x="450" y="114" text-anchor="middle">joined after both close</text>
+            <g class="f-rule"><path d="M20 176h860"/></g>
+            <text x="20" y="194">the only bridge is an ID</text>
+            <text x="880" y="194" text-anchor="end">κ ≥ 0.70 · adjudication by a third clinician</text>
+          </svg>
+          <p class="figcap"><span>Two assessors, one blind</span><span>Neither sees the other’s file</span></p>
+        </div>
+      </section>
+
+      <section class="chapter" id="label" data-title="The label" data-short="Label">
+        <header class="chapter-head">
+          <span class="chapter-num">04</span>
+          <div>
+            <h2>The label is the <em>hard part.</em></h2>
+            <p class="chapter-sub">If the target is unreliable, every model metric is theatre. The reference standard is written down before any data exists.</p>
+          </div>
+        </header>
+
+        <div class="card-grid">
+          <div class="vcard"><span class="vcard-kicker">Target condition</span><h3>DSM-5-TR MDE</h3><p>Major depressive episode with peripartum onset, confirmed by structured interview — not “perinatal distress”.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Primary window</span><h3>6–12 weeks</h3><p>0–12 months is the secondary window. The point-in-time screener is not a prognostic tool.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Reliability</span><h3>κ ≥ 0.70</h3><p>Before main data collection. Ten percent of interviews double-rated; disagreements go to a third clinician.</p></div>
+          <div class="vcard"><span class="vcard-kicker">Severity</span><h3>Mild · moderate · severe</h3><p>Clinical judgement per the labelling manual, informed by symptom count and functional impairment.</p></div>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">Excluded from the primary analysis</span>
+          Bipolar disorder, psychosis and substance-induced disorder. These participants are <strong>retained in a safety analysis</strong> — excluding them from care would be the wrong lesson.
+        </div>
+
+        <div class="quote-block">
+          <p>EPDS as both input and target is circular. The interview breaks the circle.</p>
+          <cite>Decision D1 · master plan</cite>
+        </div>
+      </section>
+
+      <section class="chapter" id="size" data-title="Size & power" data-short="Power">
+        <header class="chapter-head">
+          <span class="chapter-num">05</span>
+          <div>
+            <h2>What 600 women <em>can and cannot prove.</em></h2>
+            <p class="chapter-sub">The study is powered for a large increment. A small true effect will be reported as an estimate with a confidence interval — stated now, not after.</p>
+          </div>
+        </header>
+
+        <div class="bar-chart" data-reveal>
+          <div class="bar-row"><span class="bar-label">Pilot · Track A</span><span class="bar-track"><span class="bar-fill" style="--w:20%"></span></span><span class="bar-value">120–150</span></div>
+          <div class="bar-row"><span class="bar-label">Validation · Track B</span><span class="bar-track"><span class="bar-fill acc" style="--w:100%"></span></span><span class="bar-value">550–750</span></div>
+        </div>
+
+        <div class="stat-strip">
+          <div class="stat-cell"><span class="sn">~100</span><span class="sl">interview-confirmed cases</span><span class="ss">at 15–18% prevalence</span></div>
+          <div class="stat-cell"><span class="sn">0.85</span><span class="sl">target sensitivity</span><span class="ss">95% CI ≈ ±0.07</span></div>
+          <div class="stat-cell"><span class="sn">0.05</span><span class="sl">smallest detectable ΔAUROC</span><span class="ss">~320 women for this effect alone</span></div>
+          <div class="stat-cell"><span class="sn">0.03</span><span class="sl">video equivalence margin</span><span class="ss">would need 1,200–1,500</span></div>
+        </div>
+
+        <p class="body-text">Track A is an <strong>estimation</strong> study: consent ≥50%, usable recordings ≥70%, session ≤50 minutes, mild band ≥20%. It is not powered for a clinical-validity claim. Track B is the hypothesis test.</p>
+
+        <div class="callout">
+          <span class="callout-kicker">Planning assumption</span>
+          Four to six months from protocol freeze to first participant, once IEC approval and site permissions are in hand. The public-data work absorbs the wait.
+        </div>
+      </section>
+
+      <section class="chapter" id="safety" data-title="Safety" data-short="Safety">
+        <header class="chapter-head">
+          <span class="chapter-num">06</span>
+          <div>
+            <h2>Five triggers, <em>no exceptions.</em></h2>
+            <p class="chapter-sub">The model’s risk score never overrides a positive safety trigger. The pathway is human, named and logged.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Trigger</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td><strong>EPDS item 10 &gt; 0</strong></td><td>Same-day clinician contact and safety assessment, regardless of total score.</td></tr>
+              <tr><td><strong>Any disclosure of self-harm</strong></td><td>Immediate risk assessment; safety plan; Tele-MANAS 14416 or DMHP referral.</td></tr>
+              <tr><td><strong>Psychosis or mania suspected</strong></td><td>Same-day psychiatric referral.</td></tr>
+              <tr><td><strong>IPV disclosure</strong></td><td>Private safety assessment; do not involve family; site protocol.</td></tr>
+              <tr><td><strong>Distress during recording</strong></td><td>Pause; comfort; offer to stop; follow-up.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="body-text">A named clinician is on call during all data-collection hours. Every event is logged. Printed helplines travel with the participant: <strong>14416</strong>, <strong>181</strong>, <strong>1098</strong>, <strong>112</strong>. Never KIRAN.</p>
+
+        <p class="body-text">Full clocks, the five-question suicide check and the phone tree: <a href="safety.html" style="border-bottom:1px solid var(--ink);">Safety &amp; escalation</a>.</p>
+      </section>
+
+      <section class="chapter" id="limits" data-title="Limits" data-short="Limits">
+        <header class="chapter-head">
+          <span class="chapter-num">07</span>
+          <div>
+            <h2>Written into the protocol, <em>not discovered later.</em></h2>
+          </div>
+        </header>
+
+        <div class="acc">
+          <details open><summary><em>L1</em><span>Single country, multiple sites</span></summary><div class="acc-body"><p>Generalisability is limited to similar Indian settings. The external validation site is a held-out site, not another country.</p></div></details>
+          <details><summary><em>L2</em><span>The reference standard is imperfect</span></summary><div class="acc-body"><p>Clinical interview has its own reliability limits. That is why κ is measured and 10% of interviews are double-rated.</p></div></details>
+          <details><summary><em>L3</em><span>Video is optional and underpowered</span></summary><div class="acc-body"><p>The video sub-study cohort is self-selected and cannot support a ΔAUC claim. It is a v2 signal check, not a primary result.</p></div></details>
+          <details><summary><em>L4</em><span>Only large effects are detectable</span></summary><div class="acc-body"><p>At n=550–750, the study can detect ΔAUROC ≥0.05. A smaller effect is reported with its confidence interval, not as a significance claim.</p></div></details>
+          <details><summary><em>L5</em><span>The hospital is not a studio</span></summary><div class="acc-body"><p>Fan noise, infant crying and code-switching will produce unusable samples. The QC gate and availability-aware model exist because of this, not despite it.</p></div></details>
+          <details><summary><em>L6</em><span>ASR is not ready for deployment</span></summary><div class="acc-body"><p>Human transcription is used at research scale. Hindi WER is 39–72% and Kannada 54–98% on available systems — far from clinical use.</p></div></details>
+          <details><summary><em>L7</em><span>Follow-up is short</span></summary><div class="acc-body"><p>Six months is enough for a point-in-time screener, not for prognosis or trajectories.</p></div></details>
+          <details><summary><em>L8</em><span>Public data cannot substitute for local validation</span></summary><div class="acc-body"><p>Synthetic and public-data development buys pipeline maturity. It does not buy a clinical claim.</p></div></details>
+        </div>
+      </section>
+
+      <section class="chapter" id="timeline" data-title="Timeline" data-short="Timeline">
+        <header class="chapter-head">
+          <span class="chapter-num">08</span>
+          <div>
+            <h2>From signature <em>to first participant.</em></h2>
+          </div>
+        </header>
+
+        <div class="phase-rail">
+          <div class="phase"><em>6–8 weeks</em><h3>Protocol + manual</h3><p>Clinical panel signs off the label, severity bands and exclusions.</p></div>
+          <div class="phase"><em>1–3 months</em><h3>IEC review</h3><p>Submit at every site. Four to six months to first participant is realistic.</p></div>
+          <div class="phase"><em>12 weeks</em><h3>Pilot</h3><p>Track A, n=120–150. Feasibility report and go/no-go.</p></div>
+          <div class="phase"><em>15–18 months</em><h3>Validation</h3><p>Track B, 550–750 enrolled, ≥100 interview-confirmed cases.</p></div>
+          <div class="phase"><em>4–6 months</em><h3>Analysis</h3><p>Locked test set, external site, calibration and decision curves.</p></div>
+          <div class="phase"><em>M24+</em><h3>Manuscript</h3><p>Primary paper submitted; code and de-identified features released where consent permits.</p></div>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">The standard</span>
+          STARD 2015 for reporting diagnostic accuracy; TRIPOD+AI for the prediction model. Pre-registration on OSF and CTRI observational registration before recruitment.
+        </div>
+
+        <p class="body-text">Continue: <a href="evaluation.html" style="border-bottom:1px solid var(--ink);">the experiment plan</a> · <a href="safety.html" style="border-bottom:1px solid var(--ink);">safety &amp; escalation</a> · <a href="data.html" style="border-bottom:1px solid var(--ink);">the data dictionary</a>.</p>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="doc-footer">
+  <div class="wrap">
+    <div class="doc-pager" data-pager></div>
+    <div class="dfoot-bottom"><p>PPD Screening · Research dossier · Vol. 1</p><p>Research prototype. Not a medical device. No data collected.</p><a href="contents.html">All documents →</a></div>
+  </div>
+</footer>
+
+<script src="doc.js?v=1"></script>
+</body>
+</html>

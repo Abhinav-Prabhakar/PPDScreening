@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consent kit — PPD Screening</title>
+<meta name="description" content="Consent architecture, participant information sheet, clause bank, low-literacy script and monthly audit for the PPD Screening study.">
+<meta name="theme-color" content="#F4EFE4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="doc.css?v=1">
+</head>
+<body class="doc-page" data-doc="consent">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="masthead" id="masthead">
+  <a class="brand" href="index.html" aria-label="PPD Screening — home"><span class="brand-mark" aria-hidden="true"></span><span>PPD Screening</span></a>
+  <nav class="doc-crumb" aria-label="Breadcrumb"><a href="index.html#dossier">Dossier</a><span class="sep" aria-hidden="true">/</span><span>Consent kit</span></nav>
+  <div class="head-actions">
+    <a class="head-link" href="index.html">Home <span aria-hidden="true">↖</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label">Contents</span><span class="menu-btn-line" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-inner wrap">
+    <div class="menu-head"><p class="menu-kicker">Contents · Fourteen documents</p><button class="menu-close" id="menuClose" aria-label="Close contents">Close</button></div>
+    <div class="menu-catalogue" data-catalogue></div>
+    <div class="menu-foot"><a href="index.html">Home</a><a href="https://github.com/Abhinav-Prabhakar/PPDScreening" target="_blank" rel="noopener">Source ↗</a><a href="https://github.com/Abhinav-Prabhakar/PPDScreening/blob/main/CITATION.cff" target="_blank" rel="noopener">Cite ↗</a></div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="doc-hero">
+    <div class="wrap">
+      <div class="doc-hero-rule"><span>Document 11 · 13</span><span>Consent kit · v0.1</span><span>Draft for IEC submission</span></div>
+      <div class="doc-hero-grid">
+        <div class="doc-hero-copy">
+          <p class="doc-kicker">Separate ticks, plain language, no false promises</p>
+          <h1 class="doc-title">Seven decisions. <em>None bundled.</em></h1>
+          <p class="doc-lede">One information sheet and one form per language, with a separate tick for every use. A mother can join the interview and still refuse audio, video or model training. Bundled consent is invalid under DPDP s.6(2).</p>
+          <div class="doc-tags"><span>7 ticks</span><span>8 PIS sections</span><span>13 clauses</span><span>6 teach-back questions</span></div>
+        </div>
+        <aside class="doc-plate">
+          <div class="plate-top"><span>Consent</span><span>11 / 13</span></div>
+          <p class="plate-num">11</p>
+          <svg class="plate-svg" viewBox="0 0 300 132" role="img" aria-label="Seven separate consent boxes, only the first required">
+            <g class="p-ink">
+              <rect x="10" y="16" width="14" height="14"/><rect x="10" y="40" width="14" height="14"/><rect x="10" y="64" width="14" height="14"/><rect x="10" y="88" width="14" height="14"/>
+              <rect x="154" y="16" width="14" height="14"/><rect x="154" y="40" width="14" height="14"/><rect x="154" y="64" width="14" height="14"/>
+            </g>
+            <g class="p-accent">
+              <path d="M12 23l3 3 6-7"/><path d="M156 23l3 3 6-7"/>
+            </g>
+            <g>
+              <text x="34" y="27">interview · required</text>
+              <text x="34" y="51">audio</text>
+              <text x="34" y="75">video · optional</text>
+              <text x="34" y="99">training use</text>
+              <text x="178" y="27">future research</text>
+              <text x="178" y="51">feature sharing</text>
+              <text x="178" y="75">short clips</text>
+            </g>
+            <g class="p-rule"><path d="M10 116h280"/></g>
+            <text x="10" y="128">decline one · remain eligible</text>
+            <text x="290" y="128" text-anchor="end">DPDP s.6(2)</text>
+          </svg>
+          <dl class="plate-facts">
+            <div><dt>PIS</dt><dd>8 sections · ≤4 pages</dd></div>
+            <div><dt>Language</dt><dd>English · Kannada · Hindi</dd></div>
+            <div><dt>Witness</dt><dd>Impartial, not a relative</dd></div>
+            <div><dt>Audit</dt><dd>10% of forms, monthly</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="doc-shell wrap">
+    <aside class="doc-index">
+      <p class="di-label">On this page</p>
+      <nav data-section-index></nav>
+      <div class="di-source"><p>Source record</p><span>Repository markdown · not the reading interface</span></div>
+    </aside>
+
+    <article class="doc-body">
+
+      <section class="chapter" id="architecture" data-title="Architecture" data-short="Architecture">
+        <header class="chapter-head">
+          <span class="chapter-num">01</span>
+          <div>
+            <h2>One form, <em>seven decisions.</em></h2>
+            <p class="chapter-sub">A participant may take part in the interview while refusing audio, video or training use. The form must say so in plain language.</p>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Purpose</th><th>Required?</th><th>Separate tick?</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Interview and questionnaires</strong></td><td class="mono tag-yes">Yes</td><td class="mono accent">Yes</td></tr>
+              <tr><td><strong>Audio recording</strong></td><td class="mono">Yes for the audio study</td><td class="mono accent">Yes</td></tr>
+              <tr><td>Video recording</td><td class="mono">Optional sub-study</td><td class="mono accent">Yes</td></tr>
+              <tr><td>Use of recordings to train models</td><td class="mono">Optional</td><td class="mono accent">Yes</td></tr>
+              <tr><td>Future research use</td><td class="mono">Optional</td><td class="mono accent">Yes</td></tr>
+              <tr><td>Sharing de-identified features with collaborators</td><td class="mono">Optional</td><td class="mono accent">Yes</td></tr>
+              <tr><td>Publication of short de-identified clips</td><td class="mono">Optional</td><td class="mono accent">Yes</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">The legal fact</span>
+          Bundled consent is invalid under <strong>DPDP s.6(2)</strong>. Each use is separately agreed, and refusing one never disqualifies a participant from the others.
+        </div>
+      </section>
+
+      <section class="chapter" id="pis" data-title="Information sheet" data-short="PIS">
+        <header class="chapter-head">
+          <span class="chapter-num">02</span>
+          <div>
+            <h2>Eight sections. <em>Four pages. No jargon.</em></h2>
+          </div>
+        </header>
+
+        <div class="card-grid">
+          <div class="vcard"><span class="vcard-kicker">01</span><h3>What this study is about</h3><p>One paragraph. Mothers’ feelings after delivery, and whether a short voice recording can help health workers notice when support is needed.</p></div>
+          <div class="vcard"><span class="vcard-kicker">02</span><h3>Why you are being asked</h3><p>Postpartum women, 18 or older, any mood. Not only women who feel unwell.</p></div>
+          <div class="vcard"><span class="vcard-kicker">03</span><h3>What will happen</h3><p>Questions, a six-minute recording, optional video, and a separate interview with a clinician.</p></div>
+          <div class="vcard"><span class="vcard-kicker">04</span><h3>What we do with your information</h3><p>Storage, access, retention, deletion. Who can hear the recording, and for how long.</p></div>
+          <div class="vcard"><span class="vcard-kicker">05</span><h3>Risks and discomforts</h3><p>Some questions feel personal. You can skip any question. If you are distressed, we will help.</p></div>
+          <div class="vcard"><span class="vcard-kicker">06</span><h3>Benefits</h3><p>No direct benefit is guaranteed. We hope to improve screening for mothers in the future.</p></div>
+          <div class="vcard"><span class="vcard-kicker">07</span><h3>Your choices</h3><p>Voluntary. Withdraw anytime. No effect on care. Refusing audio does not end participation.</p></div>
+          <div class="vcard vcard-accent"><span class="vcard-kicker">08</span><h3>Who to contact</h3><p>PI, site investigator, IEC, Tele-MANAS 14416. A real phone number, not a blank.</p></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="clauses" data-title="Clause bank" data-short="Clauses">
+        <header class="chapter-head">
+          <span class="chapter-num">03</span>
+          <div>
+            <h2>Thirteen clauses <em>worth translating carefully.</em></h2>
+            <p class="chapter-sub">Translate and back-translate. Do not shorten without clinical and legal review. Every translation carries the same version number as the English master.</p>
+          </div>
+        </header>
+
+        <div class="acc">
+          <details open><summary><em>3.1</em><span>Purpose and no diagnosis</span></summary><div class="acc-body"><p>“We are doing research to understand how mothers feel in the months after delivery, and whether a short voice recording can help health workers notice when a mother needs support. This is research, not treatment. The app cannot diagnose you, and taking part will not change your usual care.”</p></div></details>
+
+          <details><summary><em>3.2</em><span>Voluntary participation</span></summary><div class="acc-body"><p>“You can say no. You can say yes now and change your mind later. If you say no or stop, your care at this hospital will be exactly the same. Nobody will be told that you refused.”</p></div></details>
+
+          <details><summary><em>3.3</em><span>Audio recording</span></summary><div class="acc-body"><p>“We will record your voice while you answer a few open questions. The recording is about 6 minutes. We will not record the questions the researcher asks, only your answers. Your voice can identify you even after we remove your name.”</p></div></details>
+
+          <details><summary><em>3.4</em><span>Video recording · optional</span></summary><div class="acc-body"><p>“We may also record a short video of your face and upper body while you speak. This is optional. If you say no to video, you can still take part in the audio part. Your face can identify you even after we remove your name.”</p></div></details>
+
+          <details><summary><em>3.5</em><span>Identifiability — never promise anonymity</span></summary><div class="acc-body"><p>“We will remove your name, phone number and address from the research files. But your voice and face can still identify you to someone who knows you. We will not put your recordings on the internet or share them publicly.”</p></div></details>
+
+          <details><summary><em>3.6</em><span>Storage and access</span></summary><div class="acc-body"><p>“Recordings are stored on an encrypted device and a secure server in India. Only named members of the research team can access them. We keep a log of who opens them.”</p></div></details>
+
+          <details><summary><em>3.7</em><span>Model training</span></summary><div class="acc-body"><p>“We may use your de-identified recording to teach a computer program to recognise signs of distress. If you do not want this, tick ‘no’ — you can still take part in the study.”</p></div></details>
+
+          <details><summary><em>3.8</em><span>Withdrawal and deletion</span></summary><div class="acc-body"><p>“You can withdraw at any time. If you withdraw, we will delete your raw recordings within 30 days. If your recording has already been used to train a model, we cannot remove it from the trained model, but we will stop using it and exclude it from future training. We will tell you exactly what we can and cannot undo.”</p></div></details>
+
+          <details><summary><em>3.9</em><span>Limits of confidentiality · safety</span></summary><div class="acc-body"><p>“Usually what you tell us stays private. There are exceptions. If you tell us you are thinking of harming yourself, we will connect you to a clinician today. If you tell us a child is being hurt, the law requires us to report it. If you tell us someone is hurting you at home, we will not inform the police without your permission, except where the law requires us to protect a child.”</p></div></details>
+
+          <details><summary><em>3.10</em><span>IPV — do not force disclosure</span></summary><div class="acc-body"><p>“You do not have to answer any question about your home or your relationship. If you want to speak privately, we can arrange that. We will not tell your husband or family that you took part.”</p></div></details>
+
+          <details><summary><em>3.11</em><span>Incidental findings</span></summary><div class="acc-body"><p>“If we notice something important for your health during the study, we will tell you and offer help. We will not tell your family without your permission.”</p></div></details>
+
+          <details><summary><em>3.12</em><span>Reimbursement</span></summary><div class="acc-body"><p>“We will reimburse your travel and give you ₹___ for your time. You will receive this whether or not you finish, and whether or not you answer every question. This is not payment for a good result.”</p></div></details>
+
+          <details><summary><em>3.13</em><span>Contact</span></summary><div class="acc-body"><p>“If you have questions, contact [PI name, phone]. If you have concerns about how this study is run, contact the Ethics Committee at [phone/email]. If you feel distressed, call Tele-MANAS 14416 (24 hours, free).”</p></div></details>
+        </div>
+
+        <div class="callout">
+          <span class="callout-kicker">The clause that matters most</span>
+          “Your voice can identify you even after we remove your name.” If a form promises anonymity, it is wrong and must be withdrawn.
+        </div>
+      </section>
+
+      <section class="chapter" id="lowlit" data-title="Low-literacy script" data-short="Script">
+        <header class="chapter-head">
+          <span class="chapter-num">04</span>
+          <div>
+            <h2>Read it aloud. <em>Then ask her to teach it back.</em></h2>
+            <p class="chapter-sub">Use when the participant cannot read the form. An impartial literate witness — not a relative, not connected to the research — must be present.</p>
+          </div>
+        </header>
+
+        <div class="quote-block">
+          <p>“I am going to explain the study. Stop me at any time. You can ask questions. If you agree, you can sign, or put your thumb impression. [Witness] is here to make sure I explain it properly.”</p>
+          <cite>Opening · low-literacy script</cite>
+        </div>
+
+        <h4>Six teach-back questions</h4>
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>#</th><th>Ask</th><th>Pass condition</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">1</td><td>“In your own words, what are we asking you to do?”</td><td>Must be correct.</td></tr>
+              <tr><td class="mono">2</td><td>“Can you say no? What happens to your care if you say no?”</td><td>Must be correct.</td></tr>
+              <tr><td class="mono">3</td><td>“What will we do with your voice recording?”</td><td>Re-explain if wrong.</td></tr>
+              <tr><td class="mono">4</td><td>“Who will be able to hear your recording?”</td><td>Re-explain if wrong.</td></tr>
+              <tr><td class="mono">5</td><td>“If you feel sad or want to stop, what can you do?”</td><td>Re-explain if wrong.</td></tr>
+              <tr><td class="mono">6</td><td>“What happens if you tell us you are thinking of hurting yourself?”</td><td>Must be correct.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-accent">
+          <span class="callout-kicker">Do not proceed until</span>
+          The participant can answer questions <strong>1, 2 and 6</strong> correctly. If any answer is wrong, re-explain and ask again.
+        </div>
+
+        <div class="quote-block">
+          <p>“I confirm that the information sheet and consent form were read and explained to the participant in [language], that she appeared to understand, and that she gave consent freely.”</p>
+          <cite>Witness attestation · relationship to participant: none</cite>
+        </div>
+      </section>
+
+      <section class="chapter" id="thumb" data-title="Thumb impression" data-short="Thumb">
+        <header class="chapter-head">
+          <span class="chapter-num">05</span>
+          <div>
+            <h2>If she signs <em>with a thumb.</em></h2>
+          </div>
+        </header>
+
+        <div class="timeline">
+          <div class="tl-row"><span class="tl-time">01</span><div class="tl-body"><h3>Ink pad, right thumb</h3><p>On the designated box. The witness signs beside it.</p></div></div>
+          <div class="tl-row"><span class="tl-time">02</span><div class="tl-body"><h3>Record the language</h3><p>And whether the form was read aloud. Both are study fields.</p></div></div>
+          <div class="tl-row"><span class="tl-time">03</span><div class="tl-body"><h3>Give her a copy</h3><p>With the contact numbers. If she cannot keep it safely — shared phone, shared house — offer to keep it and tell her how to retrieve it. Document her preference.</p></div></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="say" data-title="What not to say" data-short="Phrases">
+        <header class="chapter-head">
+          <span class="chapter-num">06</span>
+          <div>
+            <h2>The sentence that <em>creates a false promise.</em></h2>
+          </div>
+        </header>
+
+        <div class="ledger-wrap">
+          <table class="ledger">
+            <thead><tr><th>Do not say</th><th>Say instead</th></tr></thead>
+            <tbody>
+              <tr><td>“This will diagnose you.”</td><td>“This is a research check; it cannot diagnose.”</td></tr>
+              <tr><td>“The app says you are fine.”</td><td>Never say this — low risk is not a bill of health.</td></tr>
+              <tr><td>“You must help us.”</td><td>“Taking part is your choice.”</td></tr>
+              <tr><td>“Your husband should also agree.”</td><td>“We ask you privately; he does not need to agree.”</td></tr>
+              <tr><td>“We will give you free treatment.”</td><td>Only if a written arrangement exists.</td></tr>
+              <tr><td>“Your data is anonymous.”</td><td>“We remove identifiers; voice and face remain identifiable.”</td></tr>
+              <tr><td>“It will take 10 minutes.”</td><td>Give the real estimate: 35–45 minutes.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="audit" data-title="Consent audit" data-short="Audit">
+        <header class="chapter-head">
+          <span class="chapter-num">07</span>
+          <div>
+            <h2>Ten percent, <em>every month.</em></h2>
+          </div>
+        </header>
+
+        <div class="split">
+          <div class="split-keep">
+            <p class="split-label">Each form is checked for</p>
+            <h3>Seven completeness items</h3>
+            <ul>
+              <li>All pages signed.</li>
+              <li>Correct version number.</li>
+              <li>Language recorded.</li>
+              <li>Witness present where required.</li>
+              <li>Separate tick-boxes, not one blanket tick.</li>
+              <li>Copy given to the participant.</li>
+              <li>Thumb impression witnessed, if used.</li>
+            </ul>
+          </div>
+          <div class="split-cut">
+            <p class="split-label">If something is missing</p>
+            <h3>Correct, then report</h3>
+            <ul>
+              <li>Any missing item triggers a corrective note.</li>
+              <li>If the omission is systematic, notify the IEC.</li>
+              <li>Track refusal reasons separately — never on the consent form.</li>
+              <li>A form that fails audit is not silently fixed.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ledger-wrap">
+          <table class="ledger ledger-compact">
+            <thead><tr><th>Version</th><th>Date</th><th>Change</th><th>Approved by</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">0.1</td><td class="mono">2026-12-14</td><td>Draft clause bank.</td><td class="mono">—</td></tr>
+              <tr><td class="mono">—</td><td class="mono">—</td><td>—</td><td class="mono">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="body-text">The IEC approves each translation. Do not field an unapproved language version. Every translation carries the same version number as the English master.</p>
+
+        <p class="body-text">Continue: <a href="safety.html" style="border-bottom:1px solid var(--ink);">safety &amp; escalation</a> · <a href="protocol.html" style="border-bottom:1px solid var(--ink);">the clinical protocol</a> · <a href="questions.html" style="border-bottom:1px solid var(--ink);">the question register</a>.</p>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="doc-footer">
+  <div class="wrap">
+    <div class="doc-pager" data-pager></div>
+    <div class="dfoot-bottom"><p>PPD Screening · Research dossier · Vol. 1</p><p>Research prototype. Not a medical device. No data collected.</p><a href="contents.html">All documents →</a></div>
+  </div>
+</footer>
+
+<script src="doc.js?v=1"></script>
+</body>
+</html>
