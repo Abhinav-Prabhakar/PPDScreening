@@ -775,7 +775,7 @@
   transform-origin: left center;
   transition: transform 1.15s var(--ease) .15s;
 }
-.bar-fill.acc { background: var(--accent); }
+.bar-fill.is-accent { background: var(--accent); margin: 0; border: 0; }
 .in .bar-fill { transform: scaleX(1); }
 .bar-value {
   font-family: var(--mono);
