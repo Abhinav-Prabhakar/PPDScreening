@@ -9,6 +9,10 @@
   <img alt="License: MIT" src="https://img.shields.io/badge/LICENSE-MIT-6E6557?style=flat-square&labelColor=F6F1E6">
 </p>
 
+<p align="center">
+  <a href="https://abhinav-prabhakar.github.io/PPDScreening/"><img alt="Open the visual dossier" src="https://img.shields.io/badge/VISUAL_DOSSIER-OPEN_THE_SITE-A63A24?style=flat-square&labelColor=1A1815"></a>
+</p>
+
 <br>
 
 > **Does a six-minute speech sample tell a clinician something a validated questionnaire cannot — in a language, a care setting and a population where nobody has measured it?**
